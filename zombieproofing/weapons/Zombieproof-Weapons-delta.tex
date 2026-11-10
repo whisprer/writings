@@ -1,0 +1,1906 @@
+% =====================================================================
+% Zombieproof Weapons — Complete Source
+% Compile with pdflatex Zombieproof-Weapons.tex (run twice)
+% =====================================================================
+
+\documentclass[10pt,openright]{book}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[paperwidth=6in,paperheight=9in,margin=0.72in]{geometry}
+\usepackage{microtype}
+\usepackage{enumitem}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage{wrapfig}
+\usepackage{caption}
+\usepackage{tcolorbox}
+
+\graphicspath{ {images/} }
+
+\begin{document}
+
+% ---------------------------------------------------------------------
+% Custom Palette
+% ---------------------------------------------------------------------
+\definecolor{ink}{HTML}{1A1A1A}
+\definecolor{field}{HTML}{2E3B2E}      % Deep field green
+\definecolor{rust}{HTML}{8B3A2E}       % Warning / emphasis
+\definecolor{parch}{HTML}{F4EFE4}      % Page tint
+\definecolor{greyrule}{HTML}{7A7A72}   % Rules
+
+\color{ink}
+
+% ---------------------------------------------------------------------
+% Spacing and Lists
+% ---------------------------------------------------------------------
+\setlist[itemize]{leftmargin=1.2em,itemsep=0.2em,topsep=0.35em}
+\setlist[enumerate]{leftmargin=1.4em,itemsep=0.25em,topsep=0.35em}
+\setlength{\parskip}{0.4em}
+\setlength{\parindent}{1.05em}
+
+% ---------------------------------------------------------------------
+% Macros
+% ---------------------------------------------------------------------
+\newcommand{\blankline}[1]{%
+  \par\medskip
+  {\small\scshape #1}\par\noindent
+  \rule{0.8\textwidth}{0.4pt}\par\smallskip
+}
+
+\newcommand{\fieldrule}[1]{%
+  \begin{quote}\textbf{Field rule.}\enspace #1\end{quote}%
+}
+
+\newcommand{\warning}[1]{%
+  \par\medskip
+  \noindent\colorbox{parch}{%
+    \begin{minipage}{0.94\textwidth}
+      \vspace{0.4em}
+      {\color{rust}\textbf{Warning.}\enspace #1}
+      \vspace{0.4em}
+    \end{minipage}}%
+  \par\medskip
+}
+
+\newcommand{\targetbox}[2]{%
+  \par\medskip
+  \noindent\colorbox{parch}{%
+    \begin{minipage}{0.94\textwidth}
+      \vspace{0.35em}
+      {\color{field}\textbf{#1}}\enspace #2
+      \vspace{0.35em}
+    \end{minipage}}%
+  \par\medskip
+}
+
+% ---------------------------------------------------------------------
+% Page Style
+% ---------------------------------------------------------------------
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[LE]{\small\scshape Zombieproof Weapons}
+\fancyhead[RO]{\small\scshape\leftmark}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+
+\titleformat{\chapter}[display]
+  {\normalfont\huge\bfseries\color{field}}
+  {\filright\small\scshape Chapter \thechapter}
+  {0.5em}
+  {\Huge}
+\titlespacing*{\chapter}{0pt}{-10pt}{24pt}
+
+% =====================================================================
+% Cover Page
+% =====================================================================
+\frontmatter
+
+\begin{titlepage}
+\begin{center}
+{\small\scshape A field manual\par}
+\vspace{1.5em}
+{\LARGE Zombieproof Weapons\par}
+\vspace{0.7em}
+{\large How to Put a Brain to Rest\par}
+\vspace{2em}
+Volume VI
+\end{center}
+
+\begin{figure}
+    \centering
+    \includegraphics[width=0.5\linewidth]{fontspiece.png}
+\end{figure}
+
+% =====================================================================
+% Frontmatter
+% =====================================================================
+
+\chapter{Publishing Details}
+\blankline{C.G. Petersen}
+\blankline{whispr written word}
+\blankline{Denver, CO}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.5\linewidth]{publisher-imprint.png}
+\end{figure}
+
+\end{titlepage}
+
+% ---------------------------------------------------------------------
+% Copyright
+% ---------------------------------------------------------------------
+\chapter*{Copyright}
+Copyright \textcopyright {C. G. Petersen for whispr.dev}
+\blankline{2026}
+\blankline{Claudia G. Petersen}
+
+All rights reserved. No part of this book may be reproduced, stored, or transmitted in any form - print, electronic, photocopy, recording or coded gun salute - without the prior written permission of the publisher, except for brief passages in a review, a logbook, or a transmission you would not be ashamed to have played back.
+
+This is a work of humour, civilian self-defence education and amateur curiosity. It is not legal advice, weapon safety certification, medical advice, or permission to harm, assault, injure, or otherwise attack a being you do not have the right to touch. It is not
+a licence to manufacture explosives, modify firearms illegally, or hurt/kill anything that has a pulse. Laws outlive grids. Get a license where a license is required. Do not take apart any device you are not familiar with if you value your life or like your fingers. The undead are a metaphor. The ammunition and responsibility are not.
+
+Illustrations prepared for this edition by Grok4.0.
+
+Printed in USA
+
+\blankline{Publisher: whispr written word}
+\blankline{Place of publication: Denver, CO}
+\blankline{ISBN:}
+
+% ---------------------------------------------------------------------
+% Dedication
+% ---------------------------------------------------------------------
+\chapter*{Dedication}
+For Nine;
+
+You survive the trials and tribulations associated with knowing a wofl.
+\blankline{Surviving a zombie apocalypse will be a breeze in comparison.}
+
+% ---------------------------------------------------------------------
+%`Commentary
+% ---------------------------------------------------------------------
+\chapter{Commentary}
+
+\subsection{Foreword}
+Someone always asks, at the bad moment, what to hit. They mean the head. 
+They mean the thing that will not stop walking. They mean the crowbar in 
+the shed.
+
+I wish I could tell you that when I read the early proof of this manual it was from a place of calm, 
+academic detachment. I did not. I read it in a deeply and increasingly anxious 
+state as a person who prefers to have a plan for the worst-case scenario, and because 
+I have spent an embarrassing amount of time staring at drywall and thinking, 
+\textit{Well, if it came to that, I'd probably just use a hammer.} 
+
+This edition will not turn a reader into a marksman, because the shops are 
+closed and the ranges are full of the recently deceased. It will not turn 
+you into a ninja, a special forces operator, or a survivalist demigod. It is 
+the civilian order of operations, written for the rest of us: a safe scene, 
+a weapon you can actually use, a target you can actually reach, and a plan 
+for the next one.
+
+It keeps the tone light. Humour is a coping mechanism, and 
+frankly, if we cannot laugh at the absurdity of preparing for a fictional 
+apocalypse while the real world burns down around us, we are in for a very 
+long, very miserable century. But please do not mistake the jokes for 
+carelessness. The physics in here are real. The tensile strength of a 
+temporal bone is real. The way a .22 round behaves when it hits a skull is 
+real. The undead are a metaphor; the ammunition and the responsibility are not.
+
+You will notice that it includes sections on stealth, on zombie 
+behaviour, and on the art of simply walking away. This is because the author learned, through years of being a deeply un-brave person, that the best 
+fight is the one you never have. The best weapon is the one you never have 
+to swing. If this book has a hidden thesis, it is that: avoidance is a 
+tactic. Running away is a strategy. Survival is not about being the 
+toughest person in the room; it is about being the person who is still in 
+the room at the end, breathing quietly, with all their fingers intact.
+
+I do not know everything. I am not a doctor, a gunsmith, or a combat 
+veteran. I am just someone who reads a lot, asks a lot of questions, and 
+files it all away, and spreads the knowledge so that you my share. Take what is useful. Discard 
+what is not. And for the love of everything holy, do not try to make 
+black powder in your kitchen.
+
+Read it before you need it. Practise what can be practised. Prepare what 
+can be prepared. And remember the corollary to the only rule: the weapon 
+you have is infinitely superior to the weapon you wish you had.
+
+\textit{Dr. Katya Steiner}
+\blankline{Manhattan, NY, 2026-11-09}
+
+% ---------------------------------------------------------------------
+% Preface
+% ---------------------------------------------------------------------
+
+\subsection{Preface}
+I have dithered back 'n forth over this book near more than any other in the series so far excepting the Zombie Proof: Medic! book. Whereas in the case of Medic! it was due an immense amount of content along the lines of "whether to give advice on dosages of ketamine to give traumatically injured battle victims for emergency pain relief" ([i opted out because you simply can't go giving the general public advice to dose people up with things such as large amounts of ketamine without even a proper measure of dosage/bodyweight),
+or, that "the best way to loot a hospital is via the ambulance bays around back which are open 24/7 and direct access straight into emergency OR where crash carts laden with unsecured ketamine and other valuable supplies exist"; 
+
+Anyways, the point is, past \textit{that} litigation minefield this has left me with a fair collection of sleepless nights of it's own, since of course advising on how to injure and or kill, how to specifically cause major trauma to certain parts of the body, or operate specific weapons and generally perform combat operations of all sorts is quite clearly something anyone with sense does serious questioning toward before going ahead and publishing writings upon that topic.
+
+Nevertheless, in the case of this book i have gone ahead, taken the gamble, and put my best foot forward - I jumped right in, because it's very much more information that is \textit{widely available}, and also, much more clearly given as \textit{comedic advice} toward killing \textit{fictitious} creatures as opposed too hard to come by details of hospital interior layouts or specific dosages of certain drugs and advising upon their use involving real live human beings. In my opinion these are two very different areas indeed and quite clearly separated.
+
+So, as a result i deliver this to you hopefully quite significantly 'un-nerfed' and as close to original intended version as possible such that you can apply your own intelligence, common sense and best judgment as to how to use the information given in this book rather than being 'nannied' before you even were allowed to see the material and presented with a fait accomplis as far as what you get to know at all. This gives you the trust that you will do nothing illegal or stupid and then lets that be the safety net that allows you to know the full picture and hence really get stuck in.
+
+So, without further ado - here in its near unedited and unrestricted glory is the pretty much original full text of Zombie Proof: Weapons - the full story on how best to kill zombies!
+
+\textit{xoxo}
+
+\textit{Claudia}
+\blankline{Denver, CO, 2026-11-02}
+
+% =====================================================================
+
+\tableofcontents
+
+% =====================================================================
+\mainmatter
+
+% =====================================================================
+\chapter{The Only Rule That Matters}
+% =====================================================================
+
+\begin{quote}\emph{A zombie is not killed by trauma to the body. It is
+killed only by the destruction of the brain.}\end{quote}
+
+Everything in this book exists to serve one physical fact: a reanimated
+vector is not stopped by blood loss, by a stopped heart, or by a
+collapsed lung. The heart does not pump. The lungs do not oxygenate. The
+digestive tract does not process. The brain operates independently of the
+body's failed systems. You can sever a limb, perforate the torso, and
+watch the creature continue its slow, methodical approach.
+You can continue to damage everything bodily unto the point of reduction to absolute dust, yet, the only
+permanent solution is the physical disruption of the cerebrum, cerebellum, or brainstem.
+
+This manual is not a collection of fantasy scenarios. It is a technical
+guide to the tools, techniques, and logistics required to place a lethal
+insult inside a human skull - whether that skull is walking toward you
+at one mile per hour or sprinting at fifteen.
+
+Read it before you need it. Practise what can be practised. Prepare what
+can be prepared. And remember the corollary to the only rule: the weapon
+you have is infinitely superior to the weapon you wish you had.
+
+\fieldrule{Destroy the brain. Everything else is logistics.}
+
+% =====================================================================
+\part{The Target}
+% =====================================================================
+
+\chapter{Reading the Skull}
+
+\section*{The three-layer sandwich}
+
+The adult human cranium is not a simple dome of bone. It is a composite
+structure engineered by evolution for impact resistance: a dense, rigid
+\textbf{outer cortical table}, a porous, shock-absorbing \textbf{diplo\"e
+layer} of cancellous bone, and a dense, brittle \textbf{inner cortical
+table} that sits against the dura mater.
+
+This sandwich architecture is optimised for flexural rigidity. It
+distributes force across the skull, protecting the brain beneath. For
+your purposes, it means that a blow which would shatter a brick will
+sometimes glance off a skull, and a narrow, focused strike will often
+penetrate where a broad, powerful one fails.
+
+The outer table is hard. The diplo\"e absorbs. The inner table is where
+fracture initiates, because bone fails in tension before it fails in
+compression. When the skull bends inward at the point of impact, the
+periphery bends outward. The outer surface of that peripheral bone is
+stretched. It cracks first there, and those cracks propagate back toward
+the impact site.
+
+\section*{The weak points}
+
+Not all skull is created equal. The frontal bone - the forehead - is
+thick, convex, and reinforced. It can absorb 22 to 24 joules of dynamic
+impact energy before fracturing under controlled conditions. Do not aim
+for the forehead unless you have no alternative.
+
+\targetbox{Temporal region (the temple).}{The temporal bone is thin. It
+is concave inward. It has a lower area moment of inertia than the
+parietal or frontal bones. Under lateral impact, it fails at forces
+significantly lower than the frontal bone - sometimes as little as 2,000
+to 2,450 Newtons with a focused impactor, compared to frontal thresholds
+that can exceed 5,000 Newtons. The temple is your primary target.}
+
+\targetbox{Parietal region.}{Thicker and convex, the parietal bone is the
+upper side of the skull. It is stronger than the temporal bone but still
+far more vulnerable than the frontal. A solid strike here with a heavy
+implement will fracture, but the temporal region will fracture first.}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{plate17.png}
+  \caption{The orbital corridor: a direct, low-resistance route to the brain.}
+\end{figure}
+
+\targetbox{Ocular orbit (the eye socket).}{This is not a bone weakness.
+It is an anatomical corridor. The orbit is an opening in the skull
+through which a narrow implement can pass directly into the anterior
+cranial cavity, bypassing the thick cortical tables entirely. A thrust
+through the eye socket reaches the brain with minimal resistance. This
+is the most efficient manual kill route on the human head.}
+
+\targetbox{Occipital region (the back of the head).}{Thick and heavily
+reinforced. Under flat-plate impact testing, the occiput sustained the
+highest peak forces of any cranial region - over 15,000 Newtons. Avoid
+it unless you have a firearm and no other target.}
+
+\targetbox{Base of the skull (foramen magnum).}{The opening through which
+the spinal cord passes. A thrust upward under the jaw, angled toward the
+back of the skull, can reach the brainstem. This is difficult to execute
+on a moving target and should be considered a last-resort technique.}
+
+\section*{What destroying the brain actually requires}
+
+Linear fractures of the skull are common and often survivable in living
+humans. For a zombie, they are irrelevant. The fracture must extend
+through the bone and into the parenchyma. Bone fragments driven inward
+can shear neural tissue; a projectile that passes through the cranial
+cavity will create a permanent cavity and a temporary cavitation wave
+that can disrupt tissue beyond its physical path.
+
+For a manual weapon, this means you need \textbf{penetration} as much as
+force. A crowbar's claw concentrates energy into a small point. A
+machete's edge shears. A hammer's face delivers blunt force, but if it
+does not fracture through to the brain, the zombie continues.
+
+For a firearm, it means you need a projectile that reaches the brain with
+enough remaining energy to cause disruption. A .22 LR may enter the skull
+at close range but often lacks the momentum to exit, although a high velocity .22 may ricochet around inside the skull resulting in significant damage to brain tissue, on the other hand a lower velocity .22 may fail to to create a
+significant permanent cavity. A 5.56mm rifle round at velocity creates a
+temporary cavity large enough to cause catastrophic disruption even
+without a direct hit on the brainstem.
+
+\begin{figure}[htbp]
+      \centering
+      \includegraphics[width=\linewidth]{plate-skull.png}
+      \caption{Target zones for the destruction of the reanimated cerebrum. The orbit and temporal regions offer the lowest resistance.}
+\end{figure}
+
+\fieldrule{Bone is not the target. Bone is the door. The brain is the
+target.}
+
+\chapter{Zombie Psychology and Behavior}
+
+To defeat the dead, you must understand what drives them. Zombies do not strategize. They do not feel pain, fear, or mercy. They operate on a primitive, biological autopilot. Understanding their sensory triggers and movement logic is the key to surviving them.
+
+\section*{The Sensory Net}
+
+A zombie is a slave to its senses. It is drawn to signs of healthy, living biology. 
+
+\textbf{Sound.} They are highly attracted to sudden, loud noises. A gunshot, a car alarm, breaking glass, or a shouted command will pull every zombie within earshot toward the source. Conversely, steady, rhythmic sounds (like a generator or heavy rain) may fade into the background, but a sharp report is a dinner bell.
+
+\textbf{Light.} At night, zombies are drawn to artificial light. A flashlight, a campfire, or a lit window acts as a beacon. If you must use light, use it sparingly and shield it. 
+
+\textbf{Smell.} Zombies are drawn to the scent of living human beings—sweat, blood, and pheromones. \textbf{Cooking food} is a massive attractant. The smell of roasting meat or boiling water carries for miles and signals that a camp is nearby. Do not cook hot meals if you are trying to stay hidden.
+
+\section*{The Path of Least Resistance}
+
+Zombies possess zero tactical intelligence. They do not flank, they do not take cover, and they do not set ambushes. They operate on a simple algorithm: \textit{Move in a straight line toward the stimulus.}
+
+\textbf{Obstacle Blindness.} If a zombie is chasing you and runs into a chain-link fence, it will not try to climb it. It will push against it continuously, trying to walk through it. If a zombie falls into a deep ditch, it will not walk around; it will walk forward until it hits the opposite wall. 
+
+\textbf{The "Leading" Tactic.} Because they take the shortest path, you can herd them. A line of traffic cones, a tipped-over trash bin, or a length of spike strip will force a zombie to stumble or slow down. You can use a long pole or a thrown rock to generate a noise on one side of a street, pulling the horde away from your position, provided they can't see you.
+
+\section*{The Use of Fire and Traps}
+
+Will fire stop a zombie? No. A burning zombie is still a moving zombie, and it will set everything it touches on fire. However, \textbf{intense heat} may act as a deterrent. A wall of fire in a narrow alleyway will not kill the zombies, but the physical sensation of burning may cause them to pause or turn away, buying you a few seconds to escape. 
+
+Similarly, a zombie that steps on a bear trap or gets its leg caught in a snare will not stop moving. It will simply drag the trap with it. But the mechanical damage to the leg will reduce its mobility, making it easier to outrun or finish off.
+
+\fieldrule{The dead are predictable. The living are not.}
+
+\chapter{Disarm, Disable, and Demobilize}
+
+Destroying the brain is the only kill, but it is not always the immediate priority. If you are out of ammunition, exhausted, or facing multiple threats, you need to buy time. You can stop a zombie from being a threat without killing it by compromising its mobility.
+
+\section*{Mobility Denial}
+
+A zombie that cannot walk is a zombie you can walk away from. 
+
+\textbf{The Kneecap.} A heavy crowbar, a baseball bat, or a sturdy boot swung horizontally at the knee will dislocate the patella. The zombie will collapse. It will continue to crawl, but its speed is reduced to inches per second. 
+
+\textbf{The Achilles Tendon.} A sharp blade drawn across the back of the ankle severs the tendon. The foot becomes useless. This is a stealth manoeuvre; if you are behind a zombie and it is unaware of you, a single slice drops it silently.
+
+\textbf{The Pelvis.} A heavy impact to the hip joint can pop it out of the socket. This requires significant force (a sledgehammer or a vehicle) but permanently disables the creature's ability to stand.
+
+\section*{The Shield Arm}
+
+A weapon requires two hands: one to strike, one to defend. In the absence of a purpose-built riot shield, the support hand must control distance. A zombie's primary weapon is its bite.
+
+\textbf{The Jacket Wrap.} A heavy canvas jacket or a leather coat wrapped tightly around the non-dominant forearm and taped into place provides a bite-resistant layer and a padded surface for pushing. When a zombie closes, present the wrapped forearm. Let it bite the fabric while your weapon hand strikes the exposed temple.
+
+\textbf{The Push.} Do not grab a zombie. Grabbing ties up your hand. Use a flat palm strike to the chest or a push with a trash can lid to keep the creature at bay.
+
+\section*{Breaking the Grip}
+
+If a zombie grabs your clothing or your weapon, do not pull directly backward. You will be fighting its entire body weight. Instead, \textbf{step toward the zombie} to break its balance, and rotate the weapon sharply. The leverage will break its fingers or force it to release. 
+
+\fieldrule{The brain is the only kill. The legs are the escape route.}
+
+% =====================================================================
+\part{Weapons}
+% =====================================================================
+
+\chapter{Manual Weapons}
+
+\section{The Crowbar and Its Kin}
+
+\subsection{Why the crowbar works}
+
+A steel crowbar is the single most practical manual anti-zombie weapon for
+a civilian. It is not glamorous. It will not appear in a film trailer.
+But it possesses a combination of properties that no other common tool
+matches:
+
+\textbf{Durability.} Forged steel, designed to pry and lever loads that
+would destroy a wooden handle or bend a lesser bar. It does not break.
+
+\textbf{Reach.} A 24- to 36-inch crowbar keeps the zombie's hands and
+teeth at a distance while you strike.
+
+\textbf{Concentrated force.} The curved claw end focuses kinetic energy
+onto a small surface area. A smaller contact area means greater pressure for the
+same swing. The claw punches through the temporal bone with far less
+effort than a flat hammer face.
+
+\textbf{Secondary function.} The crowbar opens doors, pries crates, and
+shifts debris. A weapon that is also a tool is a weapon you will actually
+carry.
+
+\textbf{The thrust option.} The curved, semi-sharpened end can be driven
+through the eye socket into the brain case.
+
+\subsection*{Technique in Confined Spaces}
+
+If you are fighting in a hallway or a room, you cannot swing a crowbar like a baseball bat. 
+
+\textbf{The Choked Grip.} Slide your hands closer together, about six inches apart. This shortens the lever arm, preventing the bar from hitting walls, but still allows you to generate enough force to fracture a skull.
+
+\textbf{The Piston Strike.} Instead of swinging in a wide arc, use a short, sharp thrust directly forward, driving the claw into the eye socket or the temple. Your elbow should stay tucked in. 
+
+\textbf{The Swing.} In open areas, a short, controlled arc is best. Do not wind up. You need accuracy, not power. Aim for the temple. A horizontal strike to the side of the head is more reliable than an overhead strike, which can leave you open if you miss.
+
+\subsection*{Recovery}
+
+After a strike, the bar may lodge in bone. Do not panic. Plant a foot on the zombie's chest if it is falling, and pull. If it does not come free, abandon it and transition to a secondary weapon. A crowbar that you cannot retrieve is a crowbar you have lost.
+
+\section*{Other bludgeons}
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=1\linewidth]{plate27.png}
+    \caption{Creativity and imagination go a long way when it comes to melee weapons.}
+\end{figure}
+
+\textbf{The carpenter's hammer.} Effective for a single focused strike to
+the temple, but the handle is short. A zombie can grab your arm before
+you recover. Use only if you have no better option.
+
+\textbf{The sledgehammer.} Devastating force, but heavy, slow, and
+exhausting. A missed swing leaves you off-balance and vulnerable. Not
+recommended for sustained combat.
+
+\textbf{The baseball bat.} Light and fast, but it distributes force over
+a broad surface. It may fracture the skull without penetrating to the
+brain. An aluminium bat will bend after repeated strikes. Wooden bats
+crack. Use as a distraction or a stopping blow, not a killing weapon.
+
+\section*{The trench spike}
+
+The trench spike - a seven-inch steel spike with a brass-knuckle
+handle - was designed in World War I to penetrate steel helmets. Against a zombie skull, it is near-perfect:
+the narrow spike concentrates force, the knuckle guard protects your
+hand, and the short length makes it usable in confined spaces.
+
+\fieldrule{The best manual weapon is the one that is still in your hand
+after the first swing.}
+
+\chapter{Edged Weapons}
+
+\section*{The machete}
+
+The machete is the best general-purpose edged weapon for zombie defence.
+It is light enough to swing repeatedly, heavy enough to shear through the
+cervical spine or cleave a skull, and durable enough to survive field
+conditions.
+
+\textbf{Target.} The neck. Decapitation severs the brainstem from the
+body. The zombie's body will collapse. The severed head, however, remains
+capable of biting for a short period. Do not pick it up.
+
+\textbf{Technique.} A diagonal downward stroke from shoulder to opposite
+hip. Do not aim for the skull directly unless the zombie is stationary
+and you have a clear angle; the machete edge can bind in dense bone. The
+neck is softer and more reliable.
+
+\textbf{Maintenance.} A machete edge rolls or chips with use. Carry a
+sharpening stone. A dull machete is a club, and a club is not a reliable
+zombie weapon.
+
+\section*{The Common Knife}
+
+The machete is a dedicated tool of violence. The knife is a tool of 
+civilization that happens to be very good at violence. You already have 
+a dozen of them in your kitchen drawer. In a survival scenario, the 
+most common knife you will encounter is a chef's knife, a paring knife, 
+or a folding pocket knife. 
+
+Do not dismiss the common knife. It is light, it is quiet, it is legal 
+in most places, and it is infinitely useful for non-lethal tasks like 
+cutting rope, preparing food, or skinning a rabbit. But as an anti-zombie 
+weapon, it is a highly specific tool with severe limitations.
+
+\subsection*{The Anatomy of the Blade}
+
+\textbf{The Chef's Knife (8 to 10 inches).} The workhorse. It has a 
+curved belly and a stiff spine. The weight is forward, which aids in 
+chopping. As a weapon, it is surprisingly effective for a thrust into 
+the ocular orbit, but the wide blade will bind against the orbital 
+bones if your angle is wrong. 
+
+\textbf{The Paring Knife (3 to 4 inches).} Too short for a primary 
+weapon. The blade will not reach the brain through the side of the 
+skull, and it lacks the length to reach the brainstem through the 
+base of the skull. However, it is excellent for severing the Achilles 
+tendon or the tendons in the wrist to break a grip.
+
+\textbf{The Folding Pocket Knife.} A utility tool. Most folding knives 
+do not have a locking mechanism strong enough to survive a forceful 
+thrust into bone without folding backward onto your fingers. If you 
+must use one, use it for slashing at the neck or wrists, never for 
+stabbing the skull.
+
+\textbf{The Fixed-Blade Hunting Knife.} The best compromise. A 5- to 
+6-inch blade with a full tang (the metal of the blade extends all the 
+way through the handle) will not fold, will not break, and is short 
+enough to manoeuvre in a tight space. 
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{plate-knives.png}
+  \caption{A comparison of common kitchen and utility knives. The chef's knife and hunting knife are viable weapons; the paring knife is a utility tool only.}
+\end{figure}
+
+\subsection*{Technique: The Icepick Grip}
+
+To use a knife against a skull, you cannot hold it like a hammer. You 
+must hold it like an icepick. 
+
+Grip the handle with the blade pointing downward, extending from the 
+bottom of your clenched fist. This grip generates far more downward 
+force than a standard grip, and it aligns your wrist and forearm into 
+a single, rigid column. 
+
+Aim for the ocular orbit, the temporal region, or the soft tissue 
+under the jaw. A single, hard thrust with an icepick grip will penetrate 
+the eye socket and reach the brain. 
+
+\subsection*{The Danger of the Blade}
+
+A knife is a terrible primary weapon against a horde. It requires you 
+to get within arm's reach of the teeth. Every thrust is an opportunity 
+for the zombie to grab your wrist. 
+
+Furthermore, a knife requires maintenance. Blood is acidic and 
+corrosive. A carbon steel blade left unwashed will rust overnight. 
+Always wipe your blade clean and oil it after use. 
+
+\fieldrule{A knife is not a sword. Do not swing it. Thrust it, twist it, 
+and pull it out.}
+
+\section*{The axe}
+
+A civilian axe or hatchet can crush a skull or decapitate with a single
+swing, but it requires commitment. A missed swing leaves you off-balance.
+A hatchet is a better choice for close-quarters backup; it is short
+enough to swing in a hallway and heavy enough to crack a temporal bone.
+
+\section*{Spears and thrusting weapons}
+
+A spear keeps the zombie at distance, but it does not kill reliably. A
+thrust to the torso accomplishes nothing. A thrust to the eye socket
+requires precision and a stationary target. Use a spear to pin a zombie
+against a wall or to push it away, then finish with a closer weapon.
+
+\fieldrule{Edges need maintenance. Blunts need momentum. Choose the one
+you can keep alive.}
+
+% =====================================================================
+
+\chapter{Projectile Weapons}
+\section{Non-Firearm}
+
+There is a whole world of weapons that throw things without gunpowder. 
+Bows, crossbows, blowguns, slingshots. They are quiet, they are legal 
+in many places where firearms are not, and they have a certain 
+romantic, pre-industrial appeal.
+
+They are also, with one exception, mostly terrible for killing zombies.
+
+This chapter separates the weapons that will actually put a bolt 
+through a skull from the ones that will just make the zombie angry. 
+Read it before you buy a compound bow because it looked cool in a 
+video game.
+
+\section*{The Crossbow: The Real Deal}
+
+If you must choose a non-firearm projectile weapon for zombie defence, 
+the crossbow is the only serious contender.
+
+\textbf{The Physics.} A modern hunting crossbow is not a toy. The 
+Ravin R500, for example, launches a 400-grain bolt at over 500 feet 
+per second, generating 222 foot-pounds of kinetic energy [citation:9]. 
+That is more than enough to punch through a human skull.
+
+\textbf{Forensic Evidence.} Crossbow injuries are rare in the modern 
+world, but forensic studies confirm their lethality. Case reports 
+describe "deep or total penetration injuries to the cranium" with 
+hunting bolts [citation:2]. Another study notes that "despite 
+relatively low velocity and concussive force, the sharpness and 
+propulsion force of crossbow bolts may be sufficient to enable 
+penetration of the skull at short range" [citation:8].
+
+\textbf{The Catch: Basic Bows Don't Offer a Second Shot.} A single-shot crossbow is a limited  weapon. Reloading requires significant effort and time. 
+In a zombie apocalypse, this means you get one shot, and if you miss, 
+you are holding a heavy club. 
+
+\textbf{Verdict:} A viable weapon for a single, well-aimed shot at 
+close range. Not a primary weapon. Not a combat weapon. A silent, 
+deadly one-shot tool for a specific circumstance.
+
+\section*{The Repeating Crossbow: The Modern Exception}
+
+It's wrong, however, to dismiss the crossbow as a one-shot tool. The modern 
+repeating crossbow changes the calculus entirely. These are not the 
+ancient Chinese *chu-ko-nu* - they are precision-engineered, 
+magazine-fed, rapid-fire weapons that operate on the same principle 
+as a pump-action shotgun.
+
+\textbf{The Steambow AR-Series.} The Austrian company Steambow is the 
+undisputed leader in this market. Their AR-6 Stinger II and the newer 
+M10 Tactical are the gold standard for civilian rapid-fire crossbows 
+[citation:6][citation:7]. 
+
+The mechanism is clever. The crossbow has a shoulder stock that 
+pivots downward. When you push the stock down, it pulls the string 
+back into the cocked position. When you pull the trigger, it fires. 
+You can cycle the action and fire again in about 1.5 seconds 
+[citation:6]. That is not semi-automatic in the firearm sense—you 
+still have to physically cock it with the stock—but it is a hell of 
+a lot faster than a traditional crossbow.
+
+\textbf{The Magazines.} The AR-6 holds six bolts in an upper magazine 
+[citation:6]. The M10 Tactical bumps that to ten and uses a 
+detachable box magazine that can be swapped out in about three seconds 
+[citation:7]. The bolts are proprietary, but they are designed for 
+the system.
+
+\textbf{The Power.} The standard AR-6 ships with a 55-pound limb, 
+which is a bit weak. The 90-pound upgrade delivers about 245 feet per 
+second and roughly triples the energy [citation:10]. The M10 comes 
+standard with a 75-pound limb, which Steambow claims is about 50% 
+more powerful than the base AR-6 [citation:7]. For skull penetration 
+at close range, the heavier limbs are what you want.
+
+\textbf{The EK Archery Revo7.} If you want something even more 
+aggressive, the EK Archery Revo7 is a seven-shot repeating crossbow 
+with a 90-pound draw weight and a velocity of 235–250 feet per second 
+[citation:1]. It has a self-loading mechanism and can fire in 
+"auto" mode (which just means the magazine feeds the next bolt 
+automatically as you cycle the action). It is compact, about 58 
+centimetres long, and weighs around 3 kilograms [citation:1].
+
+\textbf{The Cobra RX Adder.} The budget option. It is a five-shot 
+repeating crossbow with a 130-pound draw weight and a velocity of 
+around 256 feet per second . It costs around \$200, 
+which is significantly cheaper than the Steambow offerings. 
+The trade-off is a less refined trigger and a less modular design.
+
+\textbf{Effective Range.} Most crossbow hunters consider 40 to 50 
+yards the ethical maximum for hunting deer. Beyond that, 
+the bolt drops rapidly and loses energy. For zombie defence, treat 30 
+yards as your absolute maximum. Anything further is a waste of a bolt.
+
+\textbf{The Other Catch: The Brain is Not a Deer.} A crossbow bolt 
+creates a narrow wound channel. It will pierce the skull and enter the 
+brain, but it may not cause the kind of massive cavitation that a 
+rifle round produces. The medical literature notes that with crossbow 
+head injuries, "death may not be instantaneous but may occur from 
+intraparenchymal cerebral damage sometime thereafter" [citation:8]. 
+For a zombie, "sometime thereafter" is not good enough. You need the 
+brain destroyed *now*, not in five minutes.
+
+\textbf{The Verdict.} A repeating crossbow is not a firearm. It will 
+never have the range or the energy of a rifle. But it is quiet, it is 
+legal in most places where firearms are heavily restricted, and it 
+lets you put multiple bolts into a target's head in a matter of 
+seconds. For a survivor who cannot legally own a gun, or who wants 
+to operate without making noise, a repeating crossbow is a genuinely 
+viable primary weapon. It is the closest thing to a "silent 
+semi-automatic" that a civilian can legally buy.
+
+\begin{tcolorbox}[colback=parch, colframe=parch, boxrule=0pt, sharp corners]
+\textbf{The Catch.} Repeating crossbows are mechanically complex. 
+They have strings, limbs, magazines, and cocking mechanisms that can 
+fail. A traditional single-shot crossbow is a stick and a string; 
+a repeating crossbow is a machine. If you buy one, practise with it 
+until you know its quirks. And carry a backup weapon, because a jam 
+in a repeating crossbow is just as fatal as a jam in a pistol.
+\end{tcolorbox}
+
+\fieldrule{The repeating crossbow is the closest thing to a 
+semi-automatic that a civilian can legally own without a licence. 
+Treat it with the same respect.}
+
+\begin{tcolorbox}[colback=parch, colframe=parch, boxrule=0pt, sharp corners]
+\textbf{Legal Warning.} Crossbow laws are changing rapidly. The UK 
+government has announced plans to ban the sale of crossbows and 
+introduce a licensing scheme for existing owners following recent 
+attacks. Check your local laws before 
+purchasing. In many jurisdictions, crossbows are legal to own but 
+illegal to hunt with.
+\end{tcolorbox}
+
+\section*{The Blowgun: The Myth}
+
+You have seen it in movies. A silent puff of air, a tiny dart, and 
+the target drops dead. This is fiction.
+
+\textbf{The Physics.} A study of modern blowguns found that the 
+velocity of a blowgun dart at 2 meters was between 22 and 32 meters 
+per second, with an energy of 0.3 to 0.6 joules [citation:11]. 
+That is roughly equivalent to being hit by a thrown apple.
+
+\textbf{The Penetration.} The same study found that a blowgun dart 
+could pass through more than 7 mm of porcine bone . 
+This sounds impressive until you realize that 7 mm of pig bone is not 
+a human skull. The study concludes that the dart "can thus penetrate 
+human skin and even the cranial bone of a child and cause serious 
+injury" . Note the phrase: "of a child." An adult human 
+skull is thicker, denser, and curved. A blowgun dart will not reliably 
+penetrate it.
+
+\textbf{The Verdict:} A blowgun is a toy. It will not kill a zombie. 
+It will, at best, annoy one. Do not waste your time.
+
+\section*{The Bow: The Hunter's Tool}
+
+A modern compound bow is a devastating hunting weapon. It is also 
+one of the most difficult weapons to master.
+
+\textbf{The Learning Curve.} A crossbow can be learned in an afternoon. 
+A compound bow takes months of practice to achieve hunting accuracy. 
+In a survival scenario, you do not have months. You have the skills 
+you brought with you.
+
+\textbf{The Physical Demand.} Drawing a bow requires strength and 
+stamina. A 70-pound draw weight compound bow will exhaust you after a 
+dozen shots. A zombie horde does not care about your fatigue.
+
+\textbf{The Verdict:} If you are already an experienced archer, a bow 
+is a viable tool. If you are not, do not try to learn archery during 
+the apocalypse. Buy a crossbow or a firearm.
+
+\section*{The Slingshot: The Toy}
+
+A slingshot is not a weapon. It is a childhood memory.
+
+\textbf{The Reality.} A forum discussion on survival preparedness 
+summed it up bluntly: "Realistically forget about slingshots as a 
+viable alternative to hunt anything with. Especially if you're going 
+to place any kind of dependance on them for survival... In the hands 
+of most people they're weak, inaccurate, and quite honestly in today's 
+day and age, not even worth considering" [citation:6].
+
+\textbf{The Exception.} A heavy-duty "wrist rocket" with a strong 
+band and steel ammunition can kill small game like rats or pigeons. 
+It will not kill a zombie. It might, if you are very lucky and very 
+close, put out an eye. That is not a brain-destroying injury.
+
+\textbf{The Verdict:} A slingshot is a tool for hunting small game 
+when you have nothing else. It is not an anti-zombie weapon. Do not 
+rely on one.
+
+\section*{The Summary}
+
+\begin{itemize}
+    \item \textbf{Crossbow:} Excepting repeating bws, Viable for a single, close-range shot. Repeating bows are a significantly more promising weapon at slight risk of csot due complexity.
+    Silent. Legal in many places (for now). Requires no special 
+    strength. The best non-firearm option.
+    \item \textbf{Compound Bow:} Viable only if you are already a 
+    skilled archer. High learning curve. Physically demanding.
+    \item \textbf{Blowgun:} A toy. Will not penetrate an adult skull. 
+    Do not rely on it.
+    \item \textbf{Slingshot:} A toy. Good for rats. Useless against 
+    zombies.
+\end{itemize}
+
+% =====================================================================
+
+\section{Firearms}
+
+\textbf{Choosing a Firearm}
+
+\subsection*{The head-shot requirement}
+
+A firearm kills a zombie only if the projectile reaches and disrupts the
+brain. Body shots - even multiple body shots with a high-powered
+rifle - do not stop a zombie. They may slow it by breaking bones or
+severing the spinal cord, but a crawling zombie is still a zombie.
+
+Ammunition is finite. Every round you fire at a torso is a round you
+cannot fire at a head.
+
+\subsection*{Handguns}
+
+\textbf{9mm Luger.} The standard. Widely available, manageable recoil,
+sufficient penetration to breach the temporal or parietal bone at close
+range. A 147-grain jacketed hollow point will expand and create a
+permanent cavity, but against a skull, expansion may reduce penetration.
+A full metal jacket round may be more reliable for skull penetration.
+The difference is marginal; shot placement matters more.
+
+\textbf{.45 ACP.} Heavier projectile, larger permanent cavity, but slower and
+with more recoil. Follow-up shots are slower. For a civilian defending a
+fixed position, it is a viable choice. For mobile operations, 9mm is
+superior.
+
+\textbf{.22 LR.} The controversy. A .22 LR pistol is lightweight, ammunition
+is compact and plentiful, and recoil is negligible. It will penetrate
+the thinner parts of the skull at close range. It will often fail
+against the frontal bone or at an angle. It does not create a large
+permanent cavity. A .22 is better than nothing. It is not a primary weapon for zombie defence.
+
+\textbf{Revolvers versus semi-automatics.} A revolver is more reliable. It
+does not jam. It does not care about ammunition quality. Six rounds,
+then reload. A semi-automatic holds more rounds and reloads faster, but
+a jam at the wrong moment is fatal. 
+
+\subsection*{Rifles}
+
+\textbf{5.56\(\times\)45mm NATO / .223 Remington.} The
+standard intermediate rifle cartridge. At velocities above 2,500 feet
+per second, a 5.56mm projectile entering the cranial cavity creates a
+temporary cavitation wave that can cause catastrophic disruption beyond
+the bullet's physical path. This is the most reliable rifle cartridge
+for zombie neutralisation at practical ranges.
+
+\textbf{7.62\(\times\)39mm.} The AK-47 cartridge. Heavier
+bullet, lower velocity than 5.56, but still creates significant
+wounding. Widely available in many parts of the world. The rifles
+chambered for it (AK-pattern) are famously reliable.
+
+\textbf{.308 Winchester / 7.62\(\times\)51mm NATO.} Full-power
+rifle cartridge. Overkill for a zombie at close range, but devastating.
+Recoil is significant, ammunition is heavy, and follow-up shots are
+slow. A bolt-action .308 is a sniper's tool, not a primary defensive
+weapon.
+
+\subsection*{Shotguns}
+
+A 12-gauge shotgun at close range is devastating. A slug or a tight
+pattern of buckshot will breach the skull and destroy the brain. At
+longer ranges, the spread becomes a liability; pellets may miss the head
+entirely or strike the skull at angles that do not penetrate.
+
+A shotgun is a defensive weapon. It is not a weapon for clearing a
+building or engaging multiple zombies at distance. It holds few rounds,
+reloads slowly, and is heavy.
+
+\subsection*{The Suppressor}
+
+Noise is the enemy. A gunshot is the loudest sound in the wilderness. 
+It carries for miles, echoes off buildings, and draws every zombie 
+within earshot directly to your position. 
+
+A suppressor (often called a "silencer," though that is a misnomer) 
+will not make your gun truly silent. A suppressed 9mm pistol still 
+produces a sound similar to a loud hand clap. A suppressed rifle 
+still produces a supersonic crack as the bullet breaks the sound 
+barrier. 
+
+But it takes the edge off. It reduces the sound signature enough that 
+the zombie down the street might not hear you. More importantly, it 
+protects your hearing, allowing you to hear the zombie sneaking up 
+behind you.
+
+\subsubsection*{How They Work}
+
+A suppressor is essentially a metal tube filled with baffles. When 
+the bullet is fired, the expanding gases follow the bullet into the 
+tube. The baffles trap and cool the gases, slowing their release into 
+the atmosphere. This reduces the sound of the explosion. 
+
+\subsubsection*{Improvised Suppressors (The Improbable Option)}
+
+You cannot manufacture a high-quality suppressor from scratch in a 
+garage without a lathe and a machining license. However, if you are 
+desperate, there are improvised methods. 
+
+\textbf{The Pillow.} Pressing the muzzle of a firearm into a pillow 
+or a thick blanket before firing will muffle the sound significantly. 
+It is a one-shot trick. The fabric will catch fire or be shredded 
+by the muzzle blast.
+
+\textbf{The Oil Filter.} In some jurisdictions, people have been 
+known to attach a metal oil filter to the threaded barrel of a rifle. 
+The filter acts as a crude expansion chamber. It works for a handful 
+of shots before the internal paper filter disintegrates. 
+
+\textbf{The "Solvent Trap" (Warning).} A solvent trap is a tube 
+designed to catch cleaning fluid, but it is often used as a 
+do-it-yourself suppressor kit. Do not do this. The Bureau of Alcohol, 
+Tobacco, Firearms and Explosives (ATF) considers a solvent trap 
+with a drilled end cap to be an unregistered suppressor. \textbf{You will 
+go to prison.} 
+
+\begin{tcolorbox}[colback=parch, colframe=parch, boxrule=0pt, sharp corners]
+\textbf{Warning.} Improvised suppressors are incredibly dangerous. 
+A poorly aligned suppressor can cause a "baffle strike." The bullet 
+hits the baffle inside the tube, tumbling the bullet and potentially 
+blowing the suppressor apart. You can lose an eye, a hand, or your 
+life. If you do not have a commercially manufactured suppressor, 
+rely on stealth, distance, and the element of surprise. 
+\end{tcolorbox}
+
+\subsection*{The Legal Reality}
+
+In a true apocalypse, the law is whatever the person with the most 
+guns says it is. But before the apocalypse, suppressors are heavily 
+regulated in many countries. In the United States, they are regulated 
+under the \textit{National Firearms Act (NFA).} You must pay a \$200 tax stamp, 
+submit fingerprints and photographs, and wait months for approval. 
+
+If you are reading this manual in preparation, and you want a 
+suppressor, buy one legally. Do not try to build one in your shed. 
+The risk of blowing your fingers off is higher than the risk of 
+a zombie horde finding you. 
+
+\subsection*{What to avoid}
+
+\textbf{Chainsaws.} Heavy, loud, fuel-dependent, prone to binding in bone and
+clothing, and they splash infectious material. A chainsaw is a horror
+movie prop, not a survival tool.
+
+\textbf{Incendiary weapons.} Fire does not kill a zombie quickly. The skull
+insulates the brain. A burning zombie remains mobile for minutes or
+hours, setting fires and creating a moving hazard. Fire is a disposal
+tool, not a combat weapon.
+
+\begin{quote}
+\textbf{Field rule.} The best firearm is the one you can shoot accurately,
+reload quickly, and feed for the next year.
+\end{quote}
+
+\section{Operating the Weapon}
+
+\subsection*{The pistol}
+
+\textbf{Loading.} Insert a magazine into the grip until it clicks. Rack the
+slide - pull it fully to the rear and release it - to chamber a round.
+If the pistol has a manual safety, disengage it.
+
+\textbf{Firing.} Grip with both hands. The dominant hand wraps around the
+grip; the support hand wraps over the dominant hand. Thumbs forward.
+Align the front sight with the rear sight, place the front sight on the
+target, and squeeze the trigger smoothly. Do not jerk.
+
+\textbf{Unloading.} Remove the magazine. Rack the slide to eject the
+chambered round. Visually and physically inspect the chamber to confirm
+it is empty.
+
+\textbf{Common malfunctions.} A failure to feed means the round did not enter
+the chamber. Tap the magazine to seat it, rack the slide, and continue.
+A stovepipe means the ejected case is caught in the ejection port. Rack
+the slide to clear it.
+
+\subsection*{The bolt-action rifle}
+
+\textbf{Loading.} Open the bolt by lifting the handle and pulling it
+rearward. Insert cartridges into the internal magazine. Push the bolt forward and down to close it. 
+
+\textbf{Firing.} Push the safety off. Aim. Squeeze the trigger. After firing,
+lift the bolt handle, pull it rearward to eject the case, push forward
+to chamber a new round, and push down to lock.
+
+\subsection*{Reloading Under Pressure}
+
+In a firefight, a moment's hesitation can get you killed. 
+\textbf{The Emergency Reload.} When the gun goes click, do not look at it. Drop the empty magazine, slam a fresh one in, and rack the slide or charging handle. You should be moving backward or toward cover as you do this.
+\textbf{The New York Reload.} If you carry two handguns, do not waste time reloading the empty one. Drop it, draw the second gun, and keep firing. One gun is faster than a reload.
+
+\subsection*{Clearing a Building}
+
+Never enter a room alone if you can avoid it. If you must, "slice the pie." Stand at the doorway and step laterally, clearing one slice of the room at a time with your weapon. Do not step into the center of the room and spin around. Keep your back to a wall, keep your muzzle pointed where you are looking, and move slowly. Zombies don't shoot back, but they do lurk behind doors.
+
+\begin{quote}
+\textbf{Field rule.} Loaded, pointed safely, finger straight, until you
+intend to fire.
+\end{quote}
+
+% =====================================================================
+
+\section{Aiming for the Brain}
+
+\subsection*{The sight picture}
+
+Every firearm has sights: a front post and a rear notch or aperture. The
+correct sight picture aligns the top of the front post with the top of
+the rear sight, with equal light on either side of the post. The front
+post is placed on the target. The bullet impacts where the front sight
+is aimed, at the distance the weapon is zeroed for.
+
+At close range - under ten metres - the sight picture matters less. You
+can point the weapon at the target and fire. At longer ranges, the sight
+picture is essential.
+
+\subsection*{The target zone}
+
+Aim for the \textbf{temporal region} - the side of the head, above and
+slightly forward of the ear. The temporal bone is thin. A bullet
+striking here will penetrate into the cranial cavity with minimal
+resistance.
+
+If the zombie is facing you, aim for the \textbf{ocular orbit} or the
+\textbf{bridge of the nose}. A bullet striking the orbit will enter the
+cranial cavity directly. The forehead is the thickest part of the skull;
+a bullet may deflect or fail to penetrate if the angle is unfavourable
+or the cartridge is marginal.
+
+\subsection*{Shot placement under stress}
+
+Under stress, your accuracy degrades. This is a physiological fact, not
+a character flaw. Adrenaline increases heart rate, tremors, and tunnel
+vision. The effective range at which you can reliably hit a head-sized
+target is roughly half the range at which you can hit it on a static
+range.
+
+Practise at close ranges. Practise drawing from a holster or bringing a
+rifle to shoulder. The zombie does not shoot back, but it
+does approach, and a missed shot means it is closer.
+
+\subsection*{Ammunition selection for skull penetration}
+
+\textbf{Handguns.} Full metal jacket rounds penetrate better than hollow
+points against bone. A hollow point may expand on the skull surface and
+fail to reach the brain. For zombie defence, FMJ is preferable in
+handguns.
+
+\textbf{Rifles.} Any standard military or hunting round in an intermediate or
+full-power calibre will penetrate a skull. The concern is
+over-penetration, not under-penetration. A 5.56mm round will pass
+through a skull and may continue through walls. Be aware of what is
+behind your target.
+
+\begin{quote}
+\textbf{Field rule.} Aim small, miss small. The head is a small target, and
+the brain is smaller.
+\end{quote}
+
+% =====================================================================
+
+\chapter{The Force Multipliers: Optics and Electronics}
+
+A weapon is only as good as the information you feed it. You can have 
+the finest rifle in the world, but if you cannot see the target, range 
+the target, or aim in the dark, you are just holding an expensive club.
+
+This chapter is about the gadgets that make aiming, spotting, and 
+distance reckoning easier. The wonderful thing about most of this 
+equipment is that it is not legally a firearm. In most jurisdictions, 
+you can buy a military-grade red dot sight, a night vision monocular, 
+or a laser rangefinder online, at a hunting store, or from a military 
+surplus dealer without a licence. They are just optics. They are also 
+force multipliers that can turn a panicked civilian into a competent 
+shooter.
+
+\section*{Red Dot Sights and Holographic Sights}
+
+The red dot sight is the single greatest innovation in close-quarters 
+aiming since the iron sight. Instead of aligning a front post with a 
+rear notch—a process that requires fine motor control and clear vision 
+at both near and far distances—you simply place a glowing dot on the 
+target and squeeze the trigger.
+
+\textbf{How They Work.} A red dot sight uses a curved glass lens and an 
+LED projector to create a parallax-free aiming point. As long as the 
+dot is visible in the window, the bullet will impact where the dot is 
+placed. You do not need to center the dot. You do not need to align 
+anything. You just look at the target and put the dot on it.
+
+\textbf{The Aimpoint Legacy.} The gold standard is Aimpoint. Their 
+Comp M4 runs on a single AA battery for 80,000 hours - over eight years 
+of continuous use. Their Acro C-2, designed for pistols, 
+runs for 50,000 hours on a CR2032 and is submersible to five meters. These are the sights that the US military has trusted 
+for decades. They are expensive, but they are bombproof.
+
+\textbf{Holographic Sights.} EOTech is the other major player. 
+Holographic sights project a reticle made of laser light. The advantage 
+is a larger window and a reticle that stays crisp even if you have 
+astigmatism. The disadvantage is battery life (measured in hundreds of 
+hours, not thousands) and a slightly higher price point.
+
+\textbf{Practical Advice.} For a zombie apocalypse, a red dot is not 
+optional. It is essential. A red dot allows you to shoot with both eyes 
+open, maintaining situational awareness while placing accurate fire. 
+If you can only afford one optic, buy a red dot. 
+
+\section*{Magnified Optics: The ACOG and Its Kin}
+
+For longer ranges - say, anything beyond fifty yards—a red dot becomes a 
+liability. The dot covers too much of a distant target. You need 
+magnification.
+
+\textbf{The Trijicon ACOG.} The Advanced Combat Optical Gunsight is 
+the most famous fixed-power combat optic in the world. It has been in 
+military service since 1987. The classic models use fiber 
+optics and tritium to illuminate the reticle—no batteries required. 
+They are nearly indestructible, and the bullet drop compensation (BDC) 
+reticle allows you to estimate range and hold over for distant targets 
+without adjusting turrets.
+
+The downside is the price. A new ACOG costs more than most rifles. But 
+on the secondary market, used military-surplus ACOGs can be found for 
+a fraction of retail - around \$850 for a good condition TA31F. 
+That is still expensive, but it is a lifetime purchase. 
+
+\textbf{Variable Power Scopes.} A low-power variable optic (LPVO) like 
+a 1-6x or 1-8x scope offers a red-dot-like view at 1x and magnified 
+precision at higher powers. These are more versatile than a fixed ACOG, 
+but they have more moving parts and more failure points. 
+
+\section*{Laser Rangefinders}
+
+Guessing distance is how you miss. A laser rangefinder fires an 
+invisible beam at the target, measures the time it takes to bounce 
+back, and displays the distance in yards or meters.
+
+\textbf{How They Work.} Modern rangefinders use an integrated 
+inclinometer to calculate the "true horizontal distance" to a target, 
+accounting for the angle of the shot. This is critical 
+for uphill or downhill shots, where a standard line-of-sight 
+measurement will cause you to overshoot. Some models offer "Brush" 
+mode, which ignores foreground obstacles (like tree branches) and 
+ranges only the furthest object—useful when a zombie is standing 
+behind a bush.
+
+\textbf{Practical Use.} For zombie defence, a rangefinder is less 
+critical than for hunting, because most engagements will be at close 
+range. But if you are holding a position or trying to estimate how 
+far away a horde is, a rangefinder removes the guesswork. Bushnell, 
+Vortex, and Sig Sauer all make affordable civilian models. 
+
+\section*{Night Vision and Thermal Optics}
+
+This is where the gadget world gets genuinely exciting. Seeing in the 
+dark is a superpower. The good news is that civilian night vision is 
+legal in most places - owning a device is not regulated the way a 
+firearm is. The bad news is that the good 
+stuff is expensive, and the cheap stuff is disappointing.
+
+\textbf{Generation Gap.} Night vision is categorized by generation. 
+Gen 1 requires a bright moon and is barely better than your eyes. 
+Gen 2 works under a quarter moon. Gen 3 works on starlight alone. Gen 3 is what the military uses. Gen 3 is also what 
+you want. A Gen 3 monocular will cost \$4,500 to \$10,000 or more. 
+
+\textbf{Digital Night Vision.} The budget alternative is digital 
+night vision. These devices use a CMOS sensor (like a camera) and an 
+infrared illuminator. They work well in total darkness, but only 
+because they are shining an invisible flashlight. The image is 
+grainier, laggier, and has a shorter range than Gen 3. 
+For \$400 to \$1,200, you get a functional tool. Just do not expect 
+military performance.
+
+\textbf{Thermal Imaging.} Thermal does not amplify light. It detects 
+heat. A zombie, even a cold one, will be slightly warmer than the 
+ambient environment. A thermal monocular will spot a warm body through 
+total darkness, light fog, and thin brush. The budget tier (AGM Taipan, 
+ATN BlazeSeeker) starts around a few hundred dollars and offers 
+detection ranges of a few hundred meters. 
+The high-end tier offers crisp identification at over a kilometer, 
+but costs as much as a car.
+
+\textbf{The ITAR Warning.} If you are buying night vision from a 
+US manufacturer, be aware that high-performance Gen 3 tubes are 
+controlled under the International Traffic in Arms Regulations (ITAR). 
+This means they cannot be exported without a licence, and even 
+domestic sales are sometimes restricted. European and Asian 
+manufacturers (like NNVT) are not bound by ITAR, which makes their 
+devices easier to acquire in some markets.
+
+\section*{Binoculars, Monoculars, and Spotting Scopes}
+
+Sometimes you do not need night vision. You just need to see farther.
+
+\textbf{Binoculars.} The classic 8x42 or 10x42 binocular is the 
+standard for a reason. The 8x magnification offers a wide field of 
+view and a stable image. The 10x offers more reach at the cost of 
+some shake. For scanning a street or a tree line, binoculars are 
+essential. 
+
+\textbf{Monoculars.} A compact monocular fits in a pocket. It is less 
+comfortable to use for extended scanning than binoculars, but it is 
+better than nothing when you need to identify a shape in the distance.
+
+\textbf{Spotting Scopes.} A spotting scope offers high magnification 
+(20x to 60x) for long-range observation. These are heavy and require 
+a tripod. They are useful for watching a distant horde or checking 
+whether a figure on the horizon is a survivor or a shambler.
+
+\section*{The Legal Reality (A Brief Note)}
+
+In most of the United States, the UK, and much of Europe, owning 
+optics—including night vision and thermal - is perfectly legal. The 
+regulations generally apply to *use* (e.g., hunting at night, 
+shooting deer), not possession. 
+
+This is good news for the prepared civilian. You can build a 
+formidable observation and aiming kit without ever filling out a 
+firearms licence form. Just remember: a gadget does not make you a 
+marksman. It makes you a better-informed shooter. You still need to 
+practise. You still need to know your weapon. And you still need to 
+remember that the zombie does not care how much your optic cost.
+
+\fieldrule{The best optic is the one you can afford, mount correctly, 
+and shoot well with. The second-best optic is the one you left at home 
+because it was too heavy.}
+
+% =====================================================================
+
+\chapter{The Improbable Arsenal}
+\section{Improvised Weapons}
+
+The weapons in the previous chapters were designed for the job. They are 
+steel, lead, and momentum. But what about the strange stuff? What about 
+the things you might find in a workshop, a kitchen, or a hardware store 
+that could, in the right circumstances, put a brain to rest without a 
+crowbar or a bullet?
+
+This chapter is about the off-beat. The improvised. The things that 
+probably won't work but might, and the things that definitely will work 
+but might kill you in the process. Treat this as a thought experiment 
+with a body count. 
+
+\section*{Electricity: The Body Is a Circuit}
+
+The human body is a bag of salt water. Salt water conducts electricity. 
+Therefore, electricity can cook a brain. The theory is sound. The 
+practice is a nightmare.
+
+\subsection*{What It Takes to Kill}
+
+Forensic medicine tells us that the lethal mechanism of electricity is 
+usually not the brain. It is the heart. A current of 80 to 100 milliamps 
+alternating current (AC) passing through the chest will cause 
+ventricular fibrillation and death. For a zombie, whose 
+heart does not pump, this is irrelevant. You need to disrupt the brain.
+
+To do that, you need current to pass *through the skull* and into the 
+cerebral tissue. Bone is a resistor. It will fight you. A standard 
+household current (120 volts in the US, 240 in much of the world) can 
+cause deep burns and muscle contractions, but it is not a reliable 
+brain-killer. It will spasm the zombie, it will cook the flesh at the 
+contact points, and it will probably trip your breaker before it does 
+anything useful to the cerebrum.
+
+\subsection*{The TASER Fallacy}
+
+A conducted energy device (CED), commonly called a TASER, delivers up 
+to 50,000 volts. That sounds impressive. It is designed to cause 
+neuromuscular incapacitation—it locks up the skeletal muscles, dropping 
+the target to the ground[citation:2]. 
+
+Against a zombie, a TASER will do exactly that. It will drop the 
+creature. The muscles will seize. It will fall over.
+
+And then, when the current stops, it will get back up.
+
+The TASER does not deliver enough sustained current to the brain to 
+cause permanent tissue destruction. It is a mobility denial tool, 
+nothing more. If you have a TASER, use it to buy time to escape or to 
+line up a crowbar strike. Do not expect it to be a kill.
+
+\subsection{The TASER's 'Big' Brother - The Cattle Prod?}
+Here's the thing: a cattle prod is designed to motivate, not to incapacitate or kill. It delivers high voltage (5,000–6,000 volts) but essentially no amperage—the current is tiny, which is why it hurts like hell but doesn't stop a 2,000-pound bull's heart . A TASER, by contrast, delivers a pulsed current specifically designed to override the nervous system and cause neuromuscular incapacitation . A study comparing these devices found that the peak current from stun guns (TASERs) is two orders of magnitude greater than from cattle prods.
+
+So, in fact,  A cattle prod has even less current than a TASER - the TASER has more current, band even that's still designed to incapacitate, not cook. Neither will reliably destroy brain tissue through the skull. The prod might cause a localized burn at the contact point, but bone is a resistor, and the current that reaches the brain will be minimal.
+
+\textbf{The honest verdict:} A cattle prod is a mobility-denial tool at best. It will spasm a zombie and maybe drop it. It will not put a brain to rest. The TASER is slightly better at dropping the target, but the same limitation applies. Save your money for a crowbar.
+
+\begin{tcolorbox}[colback=parch, colframe=parch, boxrule=0pt, sharp corners]
+\textbf{Warning.} Improvised electrical weapons are a excellent way to 
+electrocute yourself. A disposable camera flash capacitor can hold 
+300 volts or more and enough energy to stop a human heart, yet is still unlikely to do significant damage to a brain however applied. 
+If you do not know what you are doing, do not do it. The zombie is 
+not worth your life.
+\end{tcolorbox}
+
+So are there farm tools that \textit{are} of noteworthy value?
+
+\section{The Cattle Gun (Captive Bolt Stunner)}
+
+Of all the agricultural tools in the world, the captive bolt stunner is 
+the one that was literally designed to destroy a brain. It is used in 
+slaughterhouses to render cattle unconscious before butchering. A 
+penetrating captive bolt gun fires a steel rod (the bolt) through the 
+skull and into the brain tissue, causing immediate and irreversible 
+damage].
+
+\textbf{The Specs.} A standard penetrating bolt is 10–12 mm in diameter 
+and penetrates 7–10 cm into the brain [citation:1][citation:2]. The 
+recommended velocity is 50–70 m/s. Veterinary studies confirm that this 
+causes laceration of the cortex, hemorrhage around the brainstem, and 
+damage to the midbrain and pons - in other words, the brain is destroyed 
+
+\textbf{The Caveats:}
+
+Aim matters. The optimal stunning location is the intersection of imaginary lines between the outside corner of the eye and the center of the opposite horn (or, for a human skull, the opposite 
+temple), slightly above the eyes. For a zombie facing you, this is actually a viable target.
+
+Penetrating vs. non-penetrating. The penetrating type (which fires a bolt that pierces the skull) is what you want. Non-penetrating stunners (which rely on blunt force) cause brain damage but are less reliable for outright destruction .
+
+Power source. Pneumatic (compressed air) models are common, but they require a compressor or air-tanks that will need charging and eventually run out, requiring a stock of replacement tanks or time to refill. Cartridge-powered models (using blank ammunition) are more self-contained and thus more practical in a grid-down scenario and likewise spring powered options also share this advantage.
+
+With cartridge/spring types you only get one shot before you need to reload the cartridge or re-cock the spring. This is where compressed air types have the advantage but of course the portability gained by operating off an air-tank is a trade for limited shots before needing a fresh tank or recharge.
+
+Legality. In many jurisdictions, captive bolt stunners are classified as agricultural equipment, not firearms. This makes them easier to acquire.
+
+Furthermore, they are quieter than a gunshot. And they are designed for exactly one task: 
+putting a bolt through a skull.
+
+\textbf{Verdict:} A legitimate, purpose-built brain-destroying tool that 
+a civilian can acquire without a firearms licence. These are a nice choice for the zombie fighter of post-apocalyptic world situation.
+
+\section*{The Laser Myth}
+
+You have seen the movies. A beam of light cuts through a skull like 
+butter. This is fiction.
+
+A laser capable of burning through human bone in a useful timeframe 
+requires enormous power. Military laser weapons designed to destroy 
+drones and missiles operate in the tens to hundreds of kilowatts[citation:3]. 
+A handheld laser pointer, even a "high-powered" one, outputs maybe 
+1 to 5 watts. It will blind a zombie if you hit it in the eye, and it 
+will burn skin if you hold it still for long enough. It will not 
+penetrate a skull.
+
+A laser's only practical anti-zombie use is as a distraction. A bright 
+beam shined in the eyes of a zombie will not stop it, but it might 
+draw its attention for a moment. It is a toy, not a tool.
+
+\section*{Sound and Vibration: The Resonance Problem}
+
+Infrasound (sound below the range of human hearing) can, at extreme 
+intensities, cause physical damage. The literature suggests that 
+exposure to infrasound at 180 decibels or above poses a risk of 
+death from pulmonary alveolar rupture[citation:13]. That is not a 
+brain-destroying weapon; that is a "shake the lungs until they pop" 
+weapon. 
+
+More importantly, generating 180 decibels of infrasound requires 
+industrial equipment. You are not going to build a sonic brain-melter 
+in your garage. 
+
+Ultrasound is used in medicine for precise, targeted brain ablation—
+focused ultrasound can heat and destroy tissue deep within the brain 
+without opening the skull. But this is used with an MRI 
+scanner for guidance, a phased array transducer, and a team of 
+neurosurgeons. It is not a field-expedient zombie weapon.
+
+You mgiht be thinking 'but you don't need sub-millimeter precision as in surgery for zombie killing!' - and you'd be right. But you're wrong about the tools you'd find in a hospital.
+
+Let's separate two things:
+
+\textbf{Ultrasonic surgical aspirators (CUSA)} are the devices surgeons use to fragment brain tumors. They work by cavitation—ultrasonic vibrations create tiny bubbles that implode, tearing apart tissue with weak intracellular bonds while sparing denser tissue. A veterinary study found that at 40 percent power, cortical disruption was consistently evident in healthy dog brains. So yes, an ultrasonic aspirator applied to brain tissue will destroy it.
+
+But here's the catch: A CUSA is designed to be used on exposed brain tissue during open surgery. It is not a "point at the head from outside" tool. The ultrasound waves will not penetrate the skull with enough intensity to cause cavitation inside the brain. The skull reflects and absorbs the energy. You would need to remove the skull first, at which point you might as well use a spoon.
+
+\textbf{What about industrial ultrasonic cleaners?} These operate at much higher power and lower frequencies. Unfortuantely these are designed to create cavitation in liquid. If you somehow submerged a zombie's head in a tank of water and blasted it with an industrial ultrasonic cleaner, you might - \textit{might} - cause enough cavitation to damage brain tissue. But this requires a tank, a power source, and a compliant zombie. It is not a practical field weapon.
+
+\textbf{What about LRADs (sound cannons)?} These are the police/military acoustic devices. They produce up to 162 dB of focused sound . At close range, this can cause hearing damage, disorientation, nausea, and pain . But the mechanism is acoustic trauma to the ears and vestibular system, not brain tissue destruction. The skull and brain are relatively transparent to sound waves at these frequencies; the damage happens in the sensory organs. A zombie does not care about its ears. An LRAD will not destroy a brain.
+
+\textbf{The verdict:} Ultrasound is a dead end for a civilian without surgical access. The "point it at the head and fry the brain" fantasy does not survive contact with the physics of the skull.
+
+\section*{The Hardware Store Solution: Power Tools}
+
+This is where the improbable becomes plausible. Power tools are 
+designed to cut, drill, and grind through hard materials. Bone is 
+a hard material. The math is simple.
+
+\subsection*{The Angle Grinder}
+
+An angle grinder with a cutting disc will go through a skull. It will 
+also throw a plume of bone dust, blood, and brain matter into the air. 
+If the zombie's fluids are infectious, you have just aerosolized the 
+pathogen directly into your face. 
+
+Furthermore, angle grinders are notorious for disc failure. A cutting 
+disc spinning at 10,000 RPM can shatter, sending high-velocity 
+fragments into the operator's face or body[citation:8]. 
+
+\textbf{Verdict:} A last-resort weapon. If you use one, wear a full 
+face shield, gloves, and a respirator. The noise will attract every 
+zombie in the neighborhood.
+
+\subsection*{The Power Drill}
+
+A drill with a long masonry bit can penetrate a skull. There are 
+documented cases of accidental fatal brain injury from power drills 
+when the bit slips through the orbital cavity or the thin temporal 
+bone[citation:20]. 
+
+The technique would be simple: place the bit against the eye socket 
+or the temple, pull the trigger, and let the drill do the work. 
+
+The problems are equally simple. The drill will bind. The bit will 
+snap. The noise is distinctive and carries. And the vibration will 
+make precision impossible on a moving target. 
+
+\textbf{Verdict:} Better than a laser. Worse than a crowbar. Use it 
+if you have no other option and can pin the zombie first.
+
+\subsection*{The Reciprocating Saw}
+
+A reciprocating saw (often called a Sawzall) with a demolition blade 
+will cut through bone. It is also heavy, loud, and requires two hands. 
+It is not a combat weapon. It is a disposal tool. Use it after the 
+zombie is down to dismember the body for easier disposal. Do not try 
+to wield it in a fight.
+
+\subsection*{Power Saws: The Directional Destroyer}
+
+A circular saw will cut through a skull. This is not speculation; it is 
+demonstrable fact: Forensic literature confirms that circular saw injuries to the head are "highly wounding and rapidly incapacitating" . A case report describes a fatality where a circular saw caused complete amputation of the upper skull and partial beheading.
+
+Another case describes a saw cut that penetrated the right hemisphere of the brain, damaging the temporal and parietal lobes and the sagittal sinus . The mechanics are brutal: a standard 40-tooth circular blade spinning at 4,000 RPM makes a cut every 370 microseconds . It doesn't just cut—it removes material.
+
+\textbf{The Directional Advantage.} Unlike an angle grinder, which throws 
+debris in a wide arc, a circular saw's blade is enclosed in a housing. 
+The biological matter is ejected primarily through the front of the 
+blade and out the bottom. If you are holding the saw, the spray is 
+directed away from you.
+
+\textbf{The Caveats.} A circular saw is heavy, two-handed, and prone to 
+kickback when the blade binds in bone. It is not a combat weapon. It is 
+an execution tool for a pinned or downed target. And you must wear a 
+respirator; you are aerosolizing brain matter.
+
+\textbf{Battery life.} A cordless circular saw will run for maybe 20–30 minutes of continuous cutting. That's enough for a few skulls, not a horde.
+
+\section*{The Kitchen Solution}
+
+If you are cornered in a kitchen, you have options that are not 
+"weapons" but can be "brain destroyers."
+
+\textbf{The Cast-Iron Skillet.} A heavy cast-iron pan, swung with both 
+hands, delivers blunt force trauma equivalent to a mace. It will 
+fracture a temporal bone. It will also bend if you hit something at 
+the wrong angle. Use it once, then drop it.
+
+\textbf{The Meat Tenderizer.} A heavy metal meat tenderizer has a 
+small, dense striking surface. It is essentially a short-handled 
+hammer designed for crushing. Aim for the temple.
+
+\textbf{The Ice Pick.} The classic lobotomy tool. A long, thin, 
+rigid spike driven through the ocular orbit with a sharp blow from 
+the palm of your hand. It requires precision and a stationary target. 
+But if you can manage it, it is quiet, efficient, and requires almost 
+no strength.
+
+\section*{Booby Traps: The Force Multiplier}
+
+For a zombie, the principle is the same as for a human intruder, but with a crucial difference: zombies will walk into the same trap repeatedly. They do not learn. They do not avoid the corpse of the zombie that fell into the pit before them. This makes traps uniquely effective against the undead.d.
+
+Practical trap designs for the civilian:
+
+\textbf{The Falling Weight (Corridor Trap.)} In a narrow hallway or doorway, rig a heavy object (a log, a concrete block, a section of pipe) above head height, supported by a tripwire or a pressure plate. When the zombie triggers it, the weight drops onto its skull. A sufficiently heavy weight (20–30 kg dropped from 2 meters) will generate enough force to fracture a skull. The advantage is that it resets itself (or can be reset manually) and requires no power.
+
+\textbf{The Spike Pit (Ground Trap.)} A camouflaged hole or a shallow depression lined with sharpened stakes. A zombie that steps in will impale its foot or leg, pinning it in place. It will not die, but it will be immobilized. You can then dispatch it at your leisure.
+
+\textbf{The Tripwire Snare.} A simple noose or loop of cable, tensioned across a doorway at ankle height. A zombie that walks through will catch its foot and fall. A fall from standing height onto a hard surface can cause skull fracture, especially if the head strikes a corner or edge. Even if it doesn't kill, a fallen zombie is a slower zombie.
+
+The caveats:
+
+You must remember where your traps are. In a panic, you will run into your own trap. Mark them. Keep a map.
+
+Traps are not selective. They will kill your allies, your family, and you just as effectively as a zombie.
+
+The ethics are yours to decide. A trap that maims a living scavenger is a war crime in most civilized legal frameworks. In a zombie apocalypse, the law is what you make of it. But you have to live with yourself afterward.
+
+\textbf{The Golden Rule of Traps:} Remember where you put them. In a 
+panic, you will run into your own trap. Mark them. Map them. And never 
+forget that a trap does not discriminate between the dead and the 
+living.
+
+A trap is a promise you make to the future. Keep it, and the 
+future might keep you.
+
+\fieldrule{The best improvised weapon is the one you already know how 
+to use. Do not learn a new tool in the middle of a fight.}
+
+% =====================================================================
+\part{Logistics}
+% =====================================================================
+
+\chapter{Ammunition and Logistics}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{plate_reloading.png}
+  \caption{Centre-fire reloading sequence. Never guess the powder charge; use published data.}
+\end{figure}
+
+\section{Reloading and Conservation}
+
+\subsection*{The principle of conservation}
+
+You cannot manufacture modern smokeless powder or primers in a
+post-apocalyptic setting with any reliability. What you have is what you
+have. Conservation is not optional.
+
+\textbf{Every shot must be aimed.} Suppressive fire is a concept for armies
+with supply chains. You are not an army. You are a survivor with a
+finite number of cartridges.
+
+\textbf{Do not practise with your defensive ammunition.} If you have a
+stock of loaded cartridges, preserve them. Practise with a .22 or an air
+rifle if possible. Dry-fire practice---snapping the trigger on an empty
+chamber - builds trigger control without consuming ammunition.
+
+\textbf{Recover your brass.} Spent cartridge cases can be reloaded if you
+have the tools, primers, and powder. Pick up every case you fire.
+
+\subsection*{Reloading basics (if you have the equipment)}
+
+Reloading a centre-fire cartridge requires: a press, dies, a shell
+holder, a priming tool, powder, bullets, and load data.
+
+\textbf{The process.} Deprime the case (remove the spent primer). Resize the
+case (return it to correct dimensions). Seat a new primer. Charge the case with powder (measured
+precisely - never guess). Seat the bullet to the correct overall length.
+
+\begin{tcolorbox}[colback=parch, colframe=parch, boxrule=0pt, sharp corners]
+\textbf{Warning.} Do not improvise powder charges. Smokeless powder is not
+interchangeable. A charge that is safe in one cartridge can destroy a
+firearm in another. Use published load data for the specific cartridge
+and bullet weight.
+\end{tcolorbox}
+
+\subsection*{Making gunpowder (black powder)}
+
+This is a last-resort measure. Black powder is not a substitute for
+smokeless powder in modern firearms. It burns dirty, corrodes metal, and
+produces lower pressure. 
+
+If you have a muzzleloader or a black-powder firearm, however, you can
+manufacture black powder from three ingredients:
+
+\textbf{Saltpetre (potassium nitrate).} The oxidiser. Modern source: stump remover
+(check the label for potassium nitrate).
+
+\textbf{Charcoal.} The fuel. Made by burning wood (willow or alder is
+traditional) in a low-oxygen environment.
+
+\textbf{Sulfur.} The third component. Modern source: garden sulfur or the tips of strike-anywhere matches.
+
+\textbf{The ratio.} Historically, black powder used approximately 75 parts
+saltpetre, 15 parts charcoal, and 10 parts sulfur by weight. 
+
+\begin{tcolorbox}[colback=parch, colframe=parch, boxrule=0pt, sharp corners]
+\textbf{Warning.} Black powder is highly flammable and sensitive to sparks and
+static. Grinding and mixing should be done with non-sparking tools, in
+small quantities, outdoors or in a well-ventilated area, with no
+ignition sources nearby. This is dangerous work. Do not attempt it
+unless you have no alternative and fully understand the risks.
+\end{tcolorbox}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{plate_blackpowder.png}
+  \caption{The historical black powder ratio and mixing schematic.}
+\end{figure}
+
+\subsection*{Making primers (the hard part)}
+
+Modern primers use lead styphnate or other sensitive compounds that you
+cannot manufacture from household materials. A cartridge without a
+working primer will not fire.
+
+\textbf{Salvage.} The most practical approach is to salvage primers from
+unfired cartridges that you cannot use (wrong calibre) or from misfired
+rounds. A primer can be removed from a case with a decapping pin and
+reused if it is intact.
+
+\begin{quote}
+\textbf{Field rule.} Brass is recoverable. Primers are not. Treat every
+primer as irreplaceable.
+\end{quote}
+
+\section{Maintenance and Storage}
+
+\subsection*{Firearms}
+
+\textbf{Cleaning.} After firing, a firearm should be cleaned as soon as
+practical. Powder residue attracts moisture and causes rust. Use a
+cleaning rod, patches, solvent, and oil. Run a patch through the bore
+until it comes out clean, then a lightly oiled patch to protect the
+metal.
+
+\textbf{Storage.} Store firearms unloaded, in a dry place. Moisture is the
+enemy. A sealed container with a desiccant pack is ideal. 
+
+\subsection*{Edged and manual weapons}
+
+\textbf{Blades.} Wipe the blade after every use. Blood and tissue are
+corrosive. A thin coat of oil protects the steel. Sharpen before you
+store, not after you need it.
+
+\textbf{Wooden hafts.} Wood dries and cracks. Treat handles with linseed oil
+once a year. A cracked haft will fail at the worst possible moment.
+
+\subsection*{Ammunition storage}
+
+Ammunition should be stored cool, dry, and dark. Heat degrades
+propellant. Moisture corrodes primers and cases. Rotate your stock. Use the oldest ammunition first. Inspect cartridges
+before loading: discard any with corroded primers, split cases, or
+loose bullets.
+
+\begin{quote}
+\textbf{Field rule.} Maintenance is boring. Boring is what keeps the weapon
+working.
+\end{quote}
+
+\section{The Bug-Out Bag and Caching}
+
+You cannot carry everything. You will need to hide supplies, weapons,
+and ammunition. A cache must be waterproof, hidden, and accessible.
+
+\subsection*{The Light Kit (Bug-Out Bag)}
+
+If you have to leave on foot, you can only carry what is on your back. Keep it light.
+\begin{itemize}
+    \item \textbf{Water:} A metal canteen or a filtration straw.
+    \item \textbf{Fire:} Two lighters, a ferrocerium rod, and dry tinder.
+    \item \textbf{Tools:} A multi-tool, a fixed-blade knife, and a compact pry bar.
+    \item \textbf{Ammo:} 50 rounds for your primary weapon.
+    \item \textbf{Clothing:} A change of socks (wool), a rain shell, and a warm layer.
+\end{itemize}
+
+\subsection*{Caching and Concealment}
+
+\textbf{The PVC Tube.} A length of 4-inch PVC pipe with threaded end
+caps makes an excellent cache. Glue a desiccant pack inside to fight
+moisture. Bury it vertically, leaving a foot of soil above it. Mark the
+location with a landmark, not a flag.
+
+\textbf{The False Wall.} In urban environments, a hollow space behind
+drywall, beneath floorboards, or inside a chimney provides concealment.
+Be careful of dampness; wrap all metal in oiled cloth.
+
+\textbf{The Decoy Cache.} If you are operating in an area with
+scavengers, leave a small, obvious box with a broken weapon or empty
+brass. Let them take it. The real cache stays hidden.
+
+% =====================================================================
+\part{Tactics}
+% =====================================================================
+
+\chapter{The Scene, the Plan, and the Next One}
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=1\linewidth]{tictacs.png}
+    \caption{No weapon compensates for a bad position.}
+\end{figure}
+
+\section{The Civilian Order of Operations}
+
+\subsection*{The safe scene}
+
+No weapon compensates for a bad position. Before you fight, secure
+your footing, your exits, and your flanks. A zombie you can see is a
+zombie you can plan for. A zombie behind you is a funeral.
+
+\textbf{Choose ground you can hold.} A doorway, a stairwell, a narrow
+corridor. These compress the zombie's approach into a single file and
+deny it the ability to surround you. 
+
+\textbf{Identify your retreat.} Every fight should have a way out. If the
+weapon fails, if the crowd grows, if the plan collapses - you need a
+door, a ladder, or a gap to fall back through. 
+
+\textbf{Clear your background.} Know what is behind your target. A missed
+shot or an over-penetrating round travels. Walls, neighbours, and your
+own allies are all downrange of a bad angle.
+
+\subsection*{The weapon you can use}
+
+\textbf{Indoors.} Short weapons. A hatchet, a trench spike, a pistol. A
+crowbar in a hallway is a lever with no room to lever. A rifle indoors
+is a club you cannot swing.
+
+\textbf{Outdoors, open ground.} Reach and distance. A spear, a machete, a
+rifle. Keep the zombie at the end of your arm, not at the end of your
+nose.
+
+\subsection*{The plan for the next one}
+
+Every engagement is a rehearsal for the next. After the immediate
+threat is down:
+
+\begin{itemize}
+  \item \textbf{Check your weapon.} Is it intact? Is it loaded? Is it still in your hand?
+  \item \textbf{Check your body.} Bites, scratches, blood contact. Treat any exposure as serious.
+  \item \textbf{Check your position.} Are there more? Is your exit still clear?
+  \item \textbf{Check your ammunition.} Count what you have left. You will need it later.
+\end{itemize}
+
+\begin{quote}
+\textbf{Field rule.} Win the fight in front of you, but plan the one behind
+it.
+\end{quote}
+
+\section{The Art of Stealth and Evasion}
+
+The best fight is the one you never have. Evasion preserves your energy, your ammunition, and your life. 
+
+\subsection*{Moving Quietly}
+
+Zombies hunt by sound. Every footstep, every rustle of clothing, and every clink of metal is a beacon.
+\textbf{Your Feet.} Walk heel-to-toe, rolling your foot down slowly. Do not drag your feet. If you have to run, run on the balls of your feet.
+\textbf{Your Gear.} Secure everything. Tape down loose buckles, wrap metal tools in cloth, and ensure your magazine pouches do not rattle. 
+\textbf{Your Pace.} Move in short bursts, then stop and listen. Zombies are slow; you do not need to rush. 
+
+\subsection*{Using Shadows and Cover}
+
+Zombies have poor eyesight, especially in the dark, but they are drawn to movement.
+\textbf{The Shadows.} Stick to the edges of streets, moving from alley to alley. Avoid walking under streetlights or through open intersections.
+\textbf{The Silhouette.} Never stand on a hilltop or in a lit doorway with the light behind you. You will be silhouetted and visible for hundreds of yards. 
+\textbf{The Distraction.} If you need to cross an open area filled with zombies, throw a rock or a piece of glass to the opposite side of the street. The noise will pull them away from your path. 
+
+\section{Silent Tactical Communication}
+
+In a group, silence is survival. A shouted warning draws a horde. You must communicate through hand signals and simple sounds. (Note: Radios are a topic for another volume; here, we rely on line-of-sight).
+
+\subsection*{Hand Signals}
+Keep your signals simple and visible. 
+\begin{itemize}
+    \item \textbf{Halt:} Raised fist.
+    \item \textbf{Listen:} Open hand cupped to the ear.
+    \item \textbf{Zombie Spotted:} Two fingers pointed at your eyes, then pointed in the direction of the threat.
+    \item \textbf{Move Out:} Sweeping arm motion forward.
+    \item \textbf{Danger/Retreat:} Closed fist pumping up and down rapidly.
+\end{itemize}
+
+\subsection*{Whistles and Bird Calls}
+If you are out of visual range, use sound, but keep it natural.
+\textbf{The Fox Whistle.} A short, sharp bark can carry over long distances and sounds like a wild animal.
+\textbf{The Bird Call.} A two-note whistle (like a chickadee) is a good way to signal "all clear." A single, long whistle means "danger."
+Never use a standard plastic referee's whistle. It sounds too much like a dinner bell to the dead.
+
+\section{After the Encounter}
+
+\subsection*{Exposure and contamination}
+
+A zombie's fluids are the vector. Treat every bite, scratch, and splash
+as a potential exposure. Wash immediately with soap and water if you
+have it. Flush the eyes with clean water. Cover open wounds before you
+continue.
+
+\subsection*{Disposal}
+
+A destroyed brain is a dead zombie, but the body remains a hazard.
+Burn it, bury it, or isolate it well away from your position. Do not
+leave a corpse where you sleep, eat, or draw water.
+
+\subsection*{Rest and resupply}
+
+Fatigue kills more survivors than teeth. A tired hand misses. A tired
+eye misjudges. A tired mind forgets the safety.
+
+Rest when you can. Eat when you can. Clean your weapon when you can.
+The next engagement does not care that you are exhausted, but your
+accuracy does.
+
+\section*{Closing}
+
+This manual has given you the target, the tools, and the order of
+operations. It has not given you experience. That you must earn, one
+careful decision at a time.
+
+The only rule is simple. Destroy the brain. Everything else - the
+weapon, the stance, the ammunition, the plan - is logistics. Master the
+logistics and the rule takes care of itself.
+
+Read it before you need it. Practise what can be practised. Prepare
+what can be prepared.
+
+And remember the corollary: the weapon you have is infinitely superior
+to the weapon you wish you had.
+
+\begin{quote}
+\textbf{Field rule.} Destroy the brain. Go home. Do it again tomorrow.
+\end{quote}
+
+\begin{center}
+\textit{End of Volume VI}
+\end{center}
+
+% ---------------------------------------------------------------------
+% Afterword by the Editor / Friend
+% ---------------------------------------------------------------------
+\chapter{Afterword}
+\emph{by Eleanor "Ellie" Vance, Editor}
+
+Katya read the final pages of this manual at my kitchen table, 
+surrounded by empty coffee cups and a stack of books about human anatomy 
+that were starting to make my roommate uncomfortable. 
+
+When she finished, she closed her laptop, looked up, and said, 
+"Okay, I think we're ready." I asked her if she felt safer now. 
+She thought about it for a moment and said, "No. But I feel more 
+prepared. And that's different."
+
+She is right. That is different. 
+
+We live in a world that is increasingly unpredictable, and there is a 
+strange comfort in knowing what to do when things go wrong. This manual 
+will not save your life by itself. It is paper and ink. But it is also 
+a set of habits. It is a reminder to check your exits, to keep your 
+tools sharp, and to keep your head down when the dead are walking.
+
+As the editor of this volume, my job was to smooth out Claudia's more 
+tangential rants (you should have seen the first draft of the chapter 
+on knives; she spent three pages comparing the metallurgy of different 
+alloys before I deleted the whole thing and told her to talk about 
+the actual *stabbing*) and to make sure she didn't accidentally 
+tell you to commit a felony. 
+
+I have known Claudia for nigh on fifteen years and Katya Steiner for twelve years, and in that time, I have 
+watched them both buy an unreasonable number of flashlights, hoard canned beans, 
+and quietly judge the structural integrity of every locked door they walk 
+past. Claudia is, to put it mildly, a little intense and Katya somewhat disturbing in her degree of measured acceptance of things somewhat ...coldly.
+
+When Claudia handed me the draft of this manual, I asked her why she didn't 
+just write a survival guide for earthquakes, or a book on how to fix a 
+leaky faucet. She looked at me over her glasses and said, "Ellie, if you 
+fix a leaky faucet wrong, you get wet. If you fix a zombie wrong, you get 
+eaten."
+
+I cannot argue with that logic. 
+
+The book you hold in your hands is a labour of obsession. It is also 
+deeply practical, frequently funny, and occasionally alarming. You will 
+find advice in here that you hope you never have to use, but if you do, 
+you will be glad Claudia was the sort of person to write it down.
+
+A word of advice on reading this volume: do not read it all at once. 
+Katya's advice is best taken here - take it in small doses, like strong coffee or 
+very expensive whiskey. Read a chapter, go check that your door hinges 
+are oiled, and come back later. 
+
+And please, for the love of everything, listen to her about the black 
+powder. I know it looks cool. It is not worth the emergency room visit.
+
+If you take anything away from this book, let it be the tone. 
+Be practical. Be prepared. Be a little bit paranoid. And above all, 
+keep your sense of humour. Because if the undead rise, and you can 
+still laugh at the absurdity of it all, you are going to be just fine. Read it, keep it on your shelf, and try not to panic. Claudia and Katya would 
+never forgive me if you panicked.
+
+So, take care of yourselves. And keep a crowbar handy. 
+Claudia would want that.
+
+\textit{Ellie Vance}
+\blankline{Brooklyn, NY, 2026-11-15}
+
+\end{document}

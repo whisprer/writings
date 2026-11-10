@@ -1,0 +1,665 @@
+This academic excerpt explores the **biomechanics of frontal skull fractures**, specifically investigating the physical forces involved when the forehead experiences a sudden blow. By examining **dynamic frontal loading** on fresh, unaltered human head specimens, the researchers identified a potential **energy failure level** typically ranging between 22 and 24 joules. Although this data provides a valuable numerical threshold for cranial damage, the authors emphasize that **further experiments are necessary** to conclusively establish this metric as a definitive standard for impact-induced skull breakage.
+
+[PDF] Biomechanics of Frontal Skull Fracture | Semantic Scholar
+
+Opens in a new window Opens an external website Opens an external website in a new window
+
+This website utilizes technologies such as cookies to enable essential site functionality, as well as for analytics, personalization, and targeted advertising. To learn more, view the following link: [Privacy Policy](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fallenai.org%2Fprivacy-policy%2F2025-02-19)
+
+Manage Preferences
+
+[Skip to search form](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2FBiomechanics-of-Frontal-Skull-Fracture-Delye-Verschueren%2F9ef8e6112f5e07584eba6718f69b04eac9ac11c5%23search-form) [Skip to main content](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2FBiomechanics-of-Frontal-Skull-Fracture-Delye-Verschueren%2F9ef8e6112f5e07584eba6718f69b04eac9ac11c5%23main-content) [Skip to account menu](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2FBiomechanics-of-Frontal-Skull-Fracture-Delye-Verschueren%2F9ef8e6112f5e07584eba6718f69b04eac9ac11c5%23account-menu) [Semantic Scholar's Logo](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2F)
+
+Search 240,766,890 papers from all fields of science
+
+Search
+
+Sign In Create Free Account
+
+* DOI: [10.1089/neu.2007.0283](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fdoi.org%2F10.1089%2Fneu.2007.0283)
+* Corpus ID: 22590642
+
+# Biomechanics of Frontal Skull Fracture
+
+```
+@article{Delye2007BiomechanicsOF,
+  title={Biomechanics of Frontal Skull Fracture},
+  author={Hans Delye and Peter Verschueren and Bart Depreitere and Ignaas Verpoest and Daniel Berckmans and Jos Vander Sloten and Georges Van der Perre and Jan Goffin},
+  journal={Journal of Neurotrauma},
+  year={2007},
+  volume={24},
+  pages={1576 - 1586},
+  url={https://api.semanticscholar.org/CorpusID:22590642}
+}
+
+```
+
+* [H. Delye](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FH.-Delye%2F49227432), [P. Verschueren](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FP.-Verschueren%2F38020621), +5 authors [J. Goffin](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FJ.-Goffin%2F34400274)
+* Published in [Journal of Neurotrauma](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fvenue%3Fname%3DJournal%2520of%2520Neurotrauma) 1 October 2007
+* Engineering, Medicine
+
+TLDR
+
+The data suggests the existence of an energy failure level in the range of 22–24 J for dynamic frontal loading of an intact unembalmed head, allowed to move with one degree of freedom, however, further experiments are necessary to confirm that this is a definitive energy criterion for skull fracture following impact. Expand
+
+[View on SAGE](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fdoi.org%2F10.1089%2Fneu.2007.0283)
+
+[lirias.kuleuven.be](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Flirias.kuleuven.be%2Fretrieve%2F487b808f-ab82-42ee-acce-020df6011b7a)
+
+Save to Library Save
+
+Create Alert Alert
+
+Cite
+
+Share
+
+70 Citations
+
+[Highly Influential Citations](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2FBiomechanics-of-Frontal-Skull-Fracture-Delye-Verschueren%2F9ef8e6112f5e07584eba6718f69b04eac9ac11c5%23citing-papers) [](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Ffaq%23influential-citations)
+
+9
+
+[Background Citations](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2FBiomechanics-of-Frontal-Skull-Fracture-Delye-Verschueren%2F9ef8e6112f5e07584eba6718f69b04eac9ac11c5%23citing-papers)
+
+20
+
+[Methods Citations](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2FBiomechanics-of-Frontal-Skull-Fracture-Delye-Verschueren%2F9ef8e6112f5e07584eba6718f69b04eac9ac11c5%23citing-papers)
+
+10
+
+[Results Citations](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2FBiomechanics-of-Frontal-Skull-Fracture-Delye-Verschueren%2F9ef8e6112f5e07584eba6718f69b04eac9ac11c5%23citing-papers)
+
+4
+
+[View All](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2FBiomechanics-of-Frontal-Skull-Fracture-Delye-Verschueren%2F9ef8e6112f5e07584eba6718f69b04eac9ac11c5%23citing-papers)
+
+* [Figures and Tables](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2FBiomechanics-of-Frontal-Skull-Fracture-Delye-Verschueren%2F9ef8e6112f5e07584eba6718f69b04eac9ac11c5%23extracted)
+* [70 Citations](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2FBiomechanics-of-Frontal-Skull-Fracture-Delye-Verschueren%2F9ef8e6112f5e07584eba6718f69b04eac9ac11c5%23citing-papers)
+* [20 References](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2FBiomechanics-of-Frontal-Skull-Fracture-Delye-Verschueren%2F9ef8e6112f5e07584eba6718f69b04eac9ac11c5%23cited-papers)
+* [Related Papers](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2FBiomechanics-of-Frontal-Skull-Fracture-Delye-Verschueren%2F9ef8e6112f5e07584eba6718f69b04eac9ac11c5%23related-papers)
+
+## Figures and Tables from this paper
+
+* [table 1 table 1](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2FBiomechanics-of-Frontal-Skull-Fracture-Delye-Verschueren%2F9ef8e6112f5e07584eba6718f69b04eac9ac11c5%2Ffigure%2F0)
+* [figure 2 figure 2](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2FBiomechanics-of-Frontal-Skull-Fracture-Delye-Verschueren%2F9ef8e6112f5e07584eba6718f69b04eac9ac11c5%2Ffigure%2F1)
+* [table 2 table 2](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2FBiomechanics-of-Frontal-Skull-Fracture-Delye-Verschueren%2F9ef8e6112f5e07584eba6718f69b04eac9ac11c5%2Ffigure%2F2)
+* [figure 3 figure 3](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2FBiomechanics-of-Frontal-Skull-Fracture-Delye-Verschueren%2F9ef8e6112f5e07584eba6718f69b04eac9ac11c5%2Ffigure%2F3)
+* [table 3 table 3](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2FBiomechanics-of-Frontal-Skull-Fracture-Delye-Verschueren%2F9ef8e6112f5e07584eba6718f69b04eac9ac11c5%2Ffigure%2F4)
+* [figure 4 figure 4](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2FBiomechanics-of-Frontal-Skull-Fracture-Delye-Verschueren%2F9ef8e6112f5e07584eba6718f69b04eac9ac11c5%2Ffigure%2F5)
+* [table 4 table 4](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2FBiomechanics-of-Frontal-Skull-Fracture-Delye-Verschueren%2F9ef8e6112f5e07584eba6718f69b04eac9ac11c5%2Ffigure%2F6)
+* [figure 5 figure 5](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2FBiomechanics-of-Frontal-Skull-Fracture-Delye-Verschueren%2F9ef8e6112f5e07584eba6718f69b04eac9ac11c5%2Ffigure%2F7)
+* [figure 6 figure 6](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2FBiomechanics-of-Frontal-Skull-Fracture-Delye-Verschueren%2F9ef8e6112f5e07584eba6718f69b04eac9ac11c5%2Ffigure%2F8)
+
+View All 9 Figures &amp; Tables
+
+## 70 Citations
+
+Citation Type
+
+Has PDF
+
+Author
+
+More Filters
+
+More Filters
+
+Filters
+
+Sort by Relevance
+
+Sort by Most Influenced Papers
+
+Sort by Citation Count
+
+Sort by Recency
+
+[
+
+### Threshold of the skull injury for blunt force impacts under free and constraint boundary conditions
+
+](https://www.semanticscholar.org/paper/Threshold-of-the-skull-injury-for-blunt-force-under-Siegenthaler-Strehl/dc27defb928df028397af77afbad204953d1d1bd)
+
+[Lea Siegenthaler](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FLea-Siegenthaler%2F5906757) [M. Strehl](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FM.-Strehl%2F72046352) [A. Vaghi](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FA.-Vaghi%2F88673429) [P. Zysset](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FP.-Zysset%2F2910343) [B. Kneubuehl](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FB.-Kneubuehl%2F5279716) [M. Frenz](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FM.-Frenz%2F2989688)
+
+Engineering, Law
+
+[International Journal of Legal Medicine](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fvenue%3Fname%3DInternational%2520Journal%2520of%2520Legal%2520Medicine)
+
+* 2019
+
+TLDR
+
+A mathematical model is developed and fitted the experimental data and it is found that in the free configuration, a larger mass increases the energy threshold for head fracture, so that in principle the two configurations are distinguishable. Expand
+
+* [3](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2Fdc27defb928df028397af77afbad204953d1d1bd%23citing-papers)
+* [Highly Influenced](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2Fdc27defb928df028397af77afbad204953d1d1bd%3Fsort%3Dis-influential%23citing-papers)
+* [PDF](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2Fdc27defb928df028397af77afbad204953d1d1bd)
+* 4 Excerpts
+
+Save
+
+[
+
+### The Structural Response of the Human Head to a Vertex Impact
+
+](https://www.semanticscholar.org/paper/The-Structural-Response-of-the-Human-Head-to-a-Thompson-Bagshaw-Quarrington/62c9e6c10e80d57bf1f8d26fcefdc373e7798880)
+
+[Darcy W. Thompson-Bagshaw](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FDarcy-W.-Thompson-Bagshaw%2F2141227986) [R. Quarrington](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FR.-Quarrington%2F20913448) [Andrew Dwyer](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FAndrew-Dwyer%2F2269033752) [Nigel R Jones](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FNigel-R-Jones%2F2243411527) [C. F. Jones](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FC.-F.-Jones%2F2257137099)
+
+Engineering, Medicine
+
+[Annals of Biomedical Engineering](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fvenue%3Fname%3DAnnals%2520of%2520Biomedical%2520Engineering)
+
+* 2023
+
+TLDR
+
+The data reported herein enhances the limited knowledge on the human head's response to a vertex impact, which may allow for validation of surrogate head models in this loading scenario. Expand
+
+* [5](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2F62c9e6c10e80d57bf1f8d26fcefdc373e7798880%23citing-papers)
+* [PDF](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2F62c9e6c10e80d57bf1f8d26fcefdc373e7798880)
+* 3 Excerpts
+
+Save
+
+[
+
+### Improved cranial fracture metrics for assessing the protective benefits of helmet systems
+
+](https://www.semanticscholar.org/paper/Improved-cranial-fracture-metrics-for-assessing-the-Allanson-Bailey/fa20d099fa35420aa7fad1537c33980d8887f779)
+
+[L. S. Allanson-Bailey](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FL.-S.-Allanson-Bailey%2F1403920751)
+
+Engineering, Medicine
+
+* 2016
+
+TLDR
+
+It was concluded that flat impact diameter and radius of curvature should be measured within BHBT assessment to improve the accuracy of cranial fracture prediction. Expand
+
+* [2](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2Ffa20d099fa35420aa7fad1537c33980d8887f779%23citing-papers)
+* [Highly Influenced](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2Ffa20d099fa35420aa7fad1537c33980d8887f779%3Fsort%3Dis-influential%23citing-papers)
+* [PDF](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2Ffa20d099fa35420aa7fad1537c33980d8887f779)
+* 6 Excerpts
+
+Save
+
+[
+
+### Does facial soft tissue protect against zygomatic fractures? Results of a finite element analysis
+
+](https://www.semanticscholar.org/paper/Does-facial-soft-tissue-protect-against-zygomatic-a-Huempfner-Hierl-Bohne/f53a4d9dd70cf2077a85ea012b6d0d2ae3b3e078)
+
+[Heike Huempfner-Hierl](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FHeike-Huempfner-Hierl%2F1399514628) [Alexander Bohne](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FAlexander-Bohne%2F2068599111) [A. Schaller](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FA.-Schaller%2F50555433) [G. Wollny](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FG.-Wollny%2F2933240) [T. Hierl](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FT.-Hierl%2F145293497)
+
+Engineering, Medicine
+
+[Head &amp; Face Medicine](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fvenue%3Fname%3DHead%2520%2526%2520Face%2520Medicine)
+
+* 2015
+
+TLDR
+
+Although this could have clinical implications, facial soft tissues may be disregarded in biomechanical simulations of the lateral midface, if only the bony structures are to be investigated. Expand
+
+* [17](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2Ff53a4d9dd70cf2077a85ea012b6d0d2ae3b3e078%23citing-papers)
+* [PDF](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2Ff53a4d9dd70cf2077a85ea012b6d0d2ae3b3e078)
+* 2 Excerpts
+
+Save
+
+[
+
+### Development of skull fracture criterion based on real-world head trauma simulations using finite element head model.
+
+](https://www.semanticscholar.org/paper/Development-of-skull-fracture-criterion-based-on-Sahoo-Deck/2821883fa5ac0066959995dda14c1d359964be6e)
+
+[D. Sahoo](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FD.-Sahoo%2F49246082) [C. Deck](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FC.-Deck%2F50460869) [N. Yoganandan](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FN.-Yoganandan%2F2435575) [R. Willinger](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FR.-Willinger%2F3174596)
+
+Engineering, Medicine
+
+[Journal of the mechanical behavior of biomedical…](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fvenue%3Fname%3DJournal%2520of%2520the%2520mechanical%2520behavior%2520of%2520biomedical%2520materials)
+
+* 2016
+
+TLDR
+
+The skull internal energy was found to be the best candidate to predict skull failure based on an in depth statistical analysis of different mechanical parameters, head kinematic-based parameter, the head injury criterion (HIC), and skull fracture correlate (SFC). Expand
+
+* [55](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2F2821883fa5ac0066959995dda14c1d359964be6e%23citing-papers)
+
+Save
+
+[
+
+### A Review of the Compressive Stiffness of the Human Head
+
+](https://www.semanticscholar.org/paper/A-Review-of-the-Compressive-Stiffness-of-the-Human-Thompson-Bagshaw-Quarrington/2e5447946a2087d43645cb73f942f6ddd68e86b0)
+
+[Darcy W. Thompson-Bagshaw](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FDarcy-W.-Thompson-Bagshaw%2F2141227986) [R. Quarrington](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FR.-Quarrington%2F20913448) [C. F. Jones](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FC.-F.-Jones%2F2257137099)
+
+Engineering, Medicine
+
+[Annals of Biomedical Engineering](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fvenue%3Fname%3DAnnals%2520of%2520Biomedical%2520Engineering)
+
+* 2022
+
+TLDR
+
+The findings from this review indicate that further work is required to assess the effect of head constraints, loading region, and impactor geometry, across a range of relevant scenarios. Expand
+
+* [8](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2F2e5447946a2087d43645cb73f942f6ddd68e86b0%23citing-papers)
+* [PDF](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2F2e5447946a2087d43645cb73f942f6ddd68e86b0)
+
+Save
+
+[
+
+### Additive Manufacturing and Mechanical Characterization of PLA-Based Skull Surrogates
+
+](https://www.semanticscholar.org/paper/Additive-Manufacturing-and-Mechanical-of-PLA-Based-Mantec%C3%B3n-Marco/a47008426ea1f5622af83dc6d7aceca9c50cc522)
+
+[Ramiro Mantecón](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FRamiro-Mantec%25C3%25B3n%2F2161915483) [M. Marco](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FM.-Marco%2F145754105) [A. Muñoz-Sanchez](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FA.-Mu%25C3%25B1oz-Sanchez%2F1413924284) [G. Youssef](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FG.-Youssef%2F48368027) [J. Díaz-Álvarez](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FJ.-D%25C3%25ADaz-%25C3%2581lvarez%2F1404700613) [H. Miguélez](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FH.-Migu%25C3%25A9lez%2F26329470)
+
+Engineering, Materials Science
+
+[Polymers](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fvenue%3Fname%3DPolymers)
+
+* 2022
+
+TLDR
+
+3D-printed human skulls are reported herein to address the need for reproducible, cost-effective, anatomically-correct surrogates and indicate that PLA-based surrogates reasonably reproduce the behavior of skulls. Expand
+
+* [7](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2Fa47008426ea1f5622af83dc6d7aceca9c50cc522%23citing-papers) [](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Freader%2Fa47008426ea1f5622af83dc6d7aceca9c50cc522)
+
+[[PDF]](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2FBiomechanics-of-Frontal-Skull-Fracture-Delye-Verschueren%2F9ef8e6112f5e07584eba6718f69b04eac9ac11c5)
+
+Save
+
+[
+
+### Modeling of head injuries induced by golf ball impacts
+
+](https://www.semanticscholar.org/paper/Modeling-of-head-injuries-induced-by-golf-ball-Li-Gao/19b155e792991b581d386e28e589ae703eb913c0)
+
+[Y.-Q. Li](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FY.-Q.-Li%2F2461497932) [Xin-Lin Gao](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FXin-Lin-Gao%2F2260607239)
+
+Engineering, Medicine
+
+* 2019
+
+TLDR
+
+It is observed that the impact force, the maximum von Mises stress in the skull, and the pressure and first principal strain in the brain increase with the increase of the impact velocity or the impact angle. Expand
+
+* [3](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2F19b155e792991b581d386e28e589ae703eb913c0%23citing-papers)
+* 1 Excerpt
+
+Save
+
+[
+
+### The Construction and Validation of a Finite Element Human Head Model for Skull Fracture
+
+](https://www.semanticscholar.org/paper/The-Construction-and-Validation-of-a-Finite-Element-Wang-Song/7a7e08970ea8cab94aa226a08a449d2770eab642)
+
+[Dan Wang](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FDan-Wang%2F2155681868) [Xuewei Song](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FXuewei-Song%2F2993773) [Xiao-Yan Sun](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FXiao-Yan-Sun%2F2261668894) [Zhi-Jun Du](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FZhi-Jun-Du%2F2496300307) [Junyuan Zhang](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FJunyuan-Zhang%2F49050492) [Hui Zhao](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FHui-Zhao%2F2153037007)
+
+Engineering, Medicine
+
+* 2014
+
+In this paper, a finite element model of human head was established based on CT scanning on a 40-year-old and 50 percentile Chinese male volunteer, and the model was verified with the experiment… Expand
+
+* [3](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2F7a7e08970ea8cab94aa226a08a449d2770eab642%23citing-papers)
+
+Save
+
+[
+
+### Development of a Human Cranial Bone Surrogate for Impact Studies
+
+](https://www.semanticscholar.org/paper/Development-of-a-Human-Cranial-Bone-Surrogate-for-Roberts-Merkle/a8880d532b0d735ab62d535e7eab6efeb1f22d2e)
+
+[J. Roberts](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FJ.-Roberts%2F27096653) [A. Merkle](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FA.-Merkle%2F40573412) +5 authors [O. Uy](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FO.-Uy%2F50622693)
+
+Engineering, Materials Science
+
+[Front. Bioeng. Biotechnol.](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fvenue%3Fname%3DFront.%2520Bioeng.%2520Biotechnol.)
+
+* 2013
+
+TLDR
+
+In order to replicate the fracture behavior of the intact human skull under impact it becomes necessary to develop a material having the mechanical properties of cranial bone, which is currently being used to construct spherical shell samples for drop tower and ballistic tests. Expand
+
+* [22](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2Fa8880d532b0d735ab62d535e7eab6efeb1f22d2e%23citing-papers)
+* [Highly Influenced](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2Fa8880d532b0d735ab62d535e7eab6efeb1f22d2e%3Fsort%3Dis-influential%23citing-papers)
+* [PDF](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2Fa8880d532b0d735ab62d535e7eab6efeb1f22d2e)
+* 6 Excerpts
+
+Save
+
+...
+
+1
+
+2
+
+3
+
+4
+
+5
+
+...
+
+## 20 References
+
+Citation Type
+
+Has PDF
+
+Author
+
+More Filters
+
+More Filters
+
+Filters
+
+Sort by Relevance
+
+Sort by Most Influential Papers
+
+Sort by Citation Count
+
+Sort by Recency
+
+[
+
+### Biomechanics of Skull Fracture
+
+](https://www.semanticscholar.org/paper/Biomechanics-of-Skull-Fracture-Yoganandan-Pintar/f8cacf44d7f9b5648fc4c9655d75a841bcbde38b)
+
+[N. Yoganandan](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FN.-Yoganandan%2F2435575) [F. Pintar](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FF.-Pintar%2F3275372) +4 authors [Richard G. Snyder](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FRichard-G.-Snyder%2F2263222782)
+
+Medicine, Engineering
+
+[Journal of neurotrauma](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fvenue%3Fname%3DJournal%2520of%2520neurotrauma)
+
+* 1995
+
+TLDR
+
+Results indicated the skull to have nonlinear structural response and the quantified biomechanical response parameters will assist in the development and validation of finite element models of head injury. Expand
+
+* [306](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2Ff8cacf44d7f9b5648fc4c9655d75a841bcbde38b%23citing-papers)
+* [Highly Influential](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2Ff8cacf44d7f9b5648fc4c9655d75a841bcbde38b%3Fsort%3Dis-influential%23citing-papers)
+* 5 Excerpts
+
+Save
+
+[
+
+### Biomechanics of temporo-parietal skull fracture.
+
+](https://www.semanticscholar.org/paper/Biomechanics-of-temporo-parietal-skull-fracture.-Yoganandan-Pintar/6106e0f98a8f6f6e0c6cfbf30487eb5943181a13)
+
+[N. Yoganandan](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FN.-Yoganandan%2F2435575) [F. Pintar](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FF.-Pintar%2F3275372)
+
+Engineering, Medicine
+
+[Clinical biomechanics](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fvenue%3Fname%3DClinical%2520biomechanics)
+
+* 2004
+
+TLDR
+
+An analysis of research on the biomechanics of head injury with an emphasis on the tolerance of the skull to lateral impacts using unembalmed and embalmed and intact and isolated specimens subjected to static and various types of dynamic loading. Expand
+
+* [174](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2F6106e0f98a8f6f6e0c6cfbf30487eb5943181a13%23citing-papers)
+* [PDF](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2F6106e0f98a8f6f6e0c6cfbf30487eb5943181a13)
+* 1 Excerpt
+
+Save
+
+[
+
+### Force and Acceleration Corridors from Lateral Head Impact
+
+](https://www.semanticscholar.org/paper/Force-and-Acceleration-Corridors-from-Lateral-Head-Yoganandan-Zhang/658e9b0958e2f03bf34239292abbd55107c1d727)
+
+[N. Yoganandan](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FN.-Yoganandan%2F2435575) [Jiang-Yue Zhang](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FJiang-Yue-Zhang%2F2108312616) [F. Pintar](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FF.-Pintar%2F3275372)
+
+Engineering, Medicine
+
+[Traffic injury prevention](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fvenue%3Fname%3DTraffic%2520injury%2520prevention)
+
+* 2004
+
+TLDR
+
+The study underscored the need to enhance the sample size to derive probability-based human tolerance to side impacts and force and acceleration responses obtained from this experimental study along with other data will be of value in validating finite element models. Expand
+
+* [43](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2F658e9b0958e2f03bf34239292abbd55107c1d727%23citing-papers)
+* 2 Excerpts
+
+Save
+
+[
+
+### Analysis of Fracture Characteristics of Cranial Bone for FE Modelling
+
+](https://www.semanticscholar.org/paper/Analysis-of-Fracture-Characteristics-of-Cranial-for-Verscueren-Berckmans/9c495a5130c4a33212a38273e4b8242d405e8e4b)
+
+[P. Verscueren](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FP.-Verscueren%2F98182482) [D. Berckmans](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FD.-Berckmans%2F2212840) [I. Verpoest](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FI.-Verpoest%2F2367979) [J. Goffin](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FJ.-Goffin%2F34400274) [J. Sloten](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FJ.-Sloten%2F1682703) [G. Van der Perre](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FG.-Van-der-Perre%2F114204971)
+
+Engineering, Medicine
+
+* 2006
+
+TLDR
+
+Testing of 191 cranial bone specimens to generate data for use in finite element modelling of the head shows fresh sample tests clearly showed a viscoelastic behaviour, which is not be observed in the embalmed specimen tests. Expand
+
+* [8](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2F9c495a5130c4a33212a38273e4b8242d405e8e4b%23citing-papers)
+* [PDF](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2F9c495a5130c4a33212a38273e4b8242d405e8e4b)
+* 2 Excerpts
+
+Save
+
+[
+
+### A new test set-up for skull fracture characterisation.
+
+](https://www.semanticscholar.org/paper/A-new-test-set-up-for-skull-fracture-Verschueren-Delye/bcf713e2d4da4aef45cfb2cc4ca5f531b628a2c4)
+
+[P. Verschueren](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FP.-Verschueren%2F38020621) [H. Delye](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FH.-Delye%2F49227432) +7 authors [G. Van der Perre](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FG.-Van-der-Perre%2F114204971)
+
+Medicine, Engineering
+
+[Journal of biomechanics](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fvenue%3Fname%3DJournal%2520of%2520biomechanics)
+
+* 2007
+
+TLDR
+
+It is concluded that skull fracture caused by blunt impact occurs before any significant motion of the head, and the proposed two-pendulum set-up is the first head impact device to allow a well-controlled measurement environment without altering the skull stress distribution. Expand
+
+* [45](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2Fbcf713e2d4da4aef45cfb2cc4ca5f531b628a2c4%23citing-papers)
+* 3 Excerpts
+
+Save
+
+[
+
+### BREAKING STRENGTH OF THE HUMAN SKULL VS IMPACT SURFACE CURVATURE
+
+](https://www.semanticscholar.org/paper/BREAKING-STRENGTH-OF-THE-HUMAN-SKULL-VS-IMPACT-Voigt-Thomas/bba48c0702eb338c3aac729898efa64b07509c02)
+
+[R. Voigt](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FR.-Voigt%2F47243818) [L. Thomas](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FL.-Thomas%2F2113669800)
+
+Engineering, Medicine
+
+* 1973
+
+TLDR
+
+The various impact conditions are related to type of skull fracture produced and several head injury parameters such as, velocity, peak force, acceleration, contact pressure and magnitude, and head injury criterion (HIC). Expand
+
+* [63](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2Fbba48c0702eb338c3aac729898efa64b07509c02%23citing-papers)
+* [Highly Influential](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2Fbba48c0702eb338c3aac729898efa64b07509c02%3Fsort%3Dis-influential%23citing-papers)
+* 1 Excerpt
+
+Save
+
+[
+
+### EFFECT OF EMBALMING ON THE MECHANICAL PROPERTIES OF BEEF BONE.
+
+](https://www.semanticscholar.org/paper/EFFECT-OF-EMBALMING-ON-THE-MECHANICAL-PROPERTIES-OF-McElhaney-Fogle/eaee92082c3a9a468f1a8aa1c299f504b69b6848)
+
+[James H. McElhaney](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FJames-H.-McElhaney%2F2254597446) [John L. Fogle](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FJohn-L.-Fogle%2F2254248227) [E. F. Byars](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FE.-F.-Byars%2F14057827) [G. Weaver](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FG.-Weaver%2F120848858)
+
+Agricultural and Food Sciences
+
+[Journal of applied physiology](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fvenue%3Fname%3DJournal%2520of%2520applied%2520physiology)
+
+* 1964
+
+Small tension and compression specimens were made from beef femurs and alternate specimens were embalmed. The stress-strain diagrams were then obtained using automatic recording equipment. From thi...
+
+* [193](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2Feaee92082c3a9a468f1a8aa1c299f504b69b6848%23citing-papers)
+
+Save
+
+[
+
+### The European Spine Phantom--a tool for standardization and quality control in spinal bone mineral measurements by DXA and QCT.
+
+](https://www.semanticscholar.org/paper/The-European-Spine-Phantom--a-tool-for-and-quality-Kalender-Felsenberg/6c5618e6a9e618cf4d15e1be058644e86e872f91)
+
+[W. Kalender](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FW.-Kalender%2F1699516) [D. Felsenberg](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FD.-Felsenberg%2F2381379) [H. Genant](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FH.-Genant%2F6097803) [Manfred Fischer](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FManfred-Fischer%2F2125673302) [J. Dequeker](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FJ.-Dequeker%2F50516786) [J. Reeve](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FJ.-Reeve%2F145811707)
+
+Engineering, Medicine
+
+[European journal of radiology](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fvenue%3Fname%3DEuropean%2520journal%2520of%2520radiology)
+
+* 1995
+
+TLDR
+
+A geometrically defined, semi-anthropomorphic phantom, the European Spine Phantom, which was used to establish standardized BMD units for DXA equipment going into effect in late 1995 is designed and tested and concludes that the ESP is suitable for daily quality assurance, cross-calibration of instruments and universal standardization. Expand
+
+* [263](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2F6c5618e6a9e618cf4d15e1be058644e86e872f91%23citing-papers)
+* 1 Excerpt
+
+Save
+
+[
+
+### The epidemiology of head injury: a prospective study of an entire community-San Diego County, California, 1978.
+
+](https://www.semanticscholar.org/paper/The-epidemiology-of-head-injury%3A-a-prospective-of-Klauber-Barrett-Connor/4c0af368706e7dea0b6d2210a9c58efd224316ae)
+
+[M. Klauber](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FM.-Klauber%2F4409612) [E. Barrett-Connor](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FE.-Barrett-Connor%2F1422060596) [L. Marshall](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FL.-Marshall%2F145590931) [S. A. Bowers](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FS.-A.-Bowers%2F32540077)
+
+Medicine
+
+[American journal of epidemiology](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fvenue%3Fname%3DAmerican%2520journal%2520of%2520epidemiology)
+
+* 1981
+
+TLDR
+
+In 1978, a prospective study of all deaths from head injury and of all patients admitted to hospitals with a diagnosis of head injury was conducted in San Diego County, California, and the frequency of motor vehicle head injuries did not vary by month. Expand
+
+* [217](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2F4c0af368706e7dea0b6d2210a9c58efd224316ae%23citing-papers)
+
+Save
+
+[
+
+### Epidemiology of head injury.
+
+](https://www.semanticscholar.org/paper/Epidemiology-of-head-injury.-Jennett/7f5b2051315ffaeab4d76f4d33a4d5c3c7cbc55f)
+
+[B. Jennett](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fauthor%2FB.-Jennett%2F6152410)
+
+Medicine
+
+[Journal of neurology, neurosurgery, and…](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fvenue%3Fname%3DJournal%2520of%2520neurology%252C%2520neurosurgery%252C%2520and%2520psychiatry)
+
+* 1996
+
+TLDR
+
+There is no ICD code for this condition; instead there are some 10 rubrics which do not reflect either severity or complications as recognised by clinicians; moreover there is such overlap between different codes that coding practices probably account for many of the discrepancies between different places or different time periods. Expand
+
+* [646](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2F7f5b2051315ffaeab4d76f4d33a4d5c3c7cbc55f%23citing-papers)
+* [PDF](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fpaper%2F7f5b2051315ffaeab4d76f4d33a4d5c3c7cbc55f)
+
+Save
+
+...
+
+1
+
+2
+
+...
+
+## Related Papers
+
+Show More
+
+2/0 Related Papers
+
+Stay Connected With Semantic Scholar
+
+Sign Up
+
+## What Is Semantic Scholar?
+
+Semantic Scholar is a free, AI-powered research tool for scientific literature, based at Ai2.
+
+[Learn More](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fabout)
+
+### About
+
+[About Us](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fabout) [Publishers](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fabout%2Fpublishers) [Blog (opens in a new tab)](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fallenai.org%2Fblog) [Ai2 Careers (opens in a new tab)](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fallenai.org%2Fcareers%3Fteam%3Dsemantic%2Bscholar%23current-openings)
+
+### Product
+
+[Product Overview](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fproduct) [Semantic Reader](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fproduct%2Fsemantic-reader) [Scholar's Hub](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fproduct%2Fscholars-hub) [Beta Program](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fproduct%2Fbeta-program) [Release Notes](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fproduct%2Frelease-notes)
+
+### API
+
+[API Overview](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fproduct%2Fapi) [API Tutorials](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fproduct%2Fapi%252Ftutorial) [API Documentation (opens in a new tab)](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fapi.semanticscholar.org%2Fapi-docs%2F) [API Gallery](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fproduct%2Fapi%252Fgallery)
+
+### Research
+
+[Publications (opens in a new tab)](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fallenai.org%2Fpapers%3Ftag%3DSemantic%2520Scholar) [Research Careers (opens in a new tab)](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fallenai.org%2Fcareers) [Resources (opens in a new tab)](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fallenai.org%2Fai-for-science)
+
+### Help
+
+[FAQ](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Ffaq) [Librarians](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fabout%2Flibrarians) [Tutorials](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fproduct%2Ftutorials) Contact
+
+Proudly built by [Ai2 (opens in a new tab)](https://www.google.com/url?sa=E&amp;q=http%3A%2F%2Fallenai.org%2F)
+
+Collaborators &amp; Attributions
+
+• [Terms of Service (opens in a new tab)](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fallenai.org%2Fterms)
+
+• [Privacy Policy (opens in a new tab)](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fallenai.org%2Fprivacy-policy.html)
+
+• Cookie preferences
+
+• [API License Agreement](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fwww.semanticscholar.org%2Fproduct%2Fapi%2Flicense)
+
+[The Allen Institute for AI (opens in a new tab)](https://www.google.com/url?sa=E&amp;q=http%3A%2F%2Fallenai.org%2F)
