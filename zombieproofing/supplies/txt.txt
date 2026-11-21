@@ -1,0 +1,175 @@
+Zombie-Proof Field Manual for Supplies, Logistics, and Looting.
+
+The Prime Directive: Why Your "Go Bag" is Only the Beginning
+You've seen the movies. The lone survivor with a backpack. That is a romantic fantasy that will get you killed. The sources are unambiguous: in a systemic collapse, hyper-lean, "just-in-time" supply chains are fatal. Your goal is not to be a mobile scavenger, but to become a stationary, self-sufficient node of operational resilience.
+
+The corporate world worships "Just-in-Time." In a crisis, this is a death sentence. Commercial supply chains rely on predictability. When the earthquake hits, the port chokes, or the undead rise, that predictability vanishes instantly. Your new mantra must be "Just-in-Case."
+
+Your inventory is no longer a financial burden; it is a life-saving buffer. It is the critical tool that decouples your survival from broken supply lines.
+
+Section 1: The Strategic Triad - What You Need to Gather
+Do not think in terms of a simple list. Think in tiers of criticality and function.
+
+Tier 1 (Critical): Acute Survival (0-72 Hours)
+These items directly prevent immediate death from injury, exposure, or dehydration.
+
+Trauma Medical: Tourniquets, hemostatic agents (QuickClot, Celox), trauma dressings, chest seals. This is not a boo-boo kit.
+
+Antimicrobials: A broad-spectrum antibiotic (e.g., veterinary amoxicillin as a fallback) is a force multiplier against infection, which was a top killer before modern medicine.
+
+Water Purification: This is non-negotiable.
+
+Primary: A high-quality mechanical filter like a Sawyer Mini or LifeStraw (rated for 100,000+ liters). They are compact, require no power, and are field-proven.
+
+Secondary: Granular calcium hypochlorite (pool shock) or unscented household bleach (sodium hypochlorite). These are for mass purification and surface disinfection. They have a long shelf life and are lightweight.
+
+Tier 2 (High): Sustained Stabilization (72 Hours - 30+ Days)
+These items act as force multipliers, allowing you to maintain energy, operational capacity, and security.
+
+High-Density Calories: Forget perishables. Your goal is calories per cubic meter. Think bulk grains (rice, flour, oats), pasta, peanut butter, canned protein (tuna, chicken), and freeze-dried meals (25-year shelf life).
+
+Off-Grid Power:
+
+Solar: A portable solar panel and a high-capacity power bank (25,000mAh+) will keep your communications and flashlights operational.
+
+Power Station: A larger portable power station (e.g., Jackery, Anker) can run a fridge, lights, or medical equipment. These are quiet and safe for indoor use, unlike generators.
+
+Security & Defense:
+
+Force Multipliers: A sturdy fixed-blade knife, a crowbar (for both prying and as a weapon), and a baseball bat are essential. A crossbow is a viable silent option if you can train with it. Firearms are a major force multiplier, but they are a magnet for conflict and require training and a reliable ammo supply.
+
+Non-Lethal: A high-lumen tactical flashlight can disorient an attacker. A sturdy pair of boots and a stab-resistant vest are invaluable for protection.
+
+Communications: A handheld VHF/UHF radio (like a Baofeng) allows you to monitor emergency broadcasts and communicate with your group over short distances.
+
+Tier 3 (Medium): Long-Term Resiliency (30+ Days)
+These items are for rebuilding and self-sufficiency.
+
+Agricultural Inputs: Seeds for high-yield, locally adapted crops. Gardening tools. This is a long-term investment.
+
+Tools & Repair: A comprehensive set of hand tools (saw, hammer, wrenches, pliers, screwdrivers). Duct tape, WD-40, and a sharpening stone are worth their weight in gold.
+
+Sanitation: The Twin-Bucket System is the gold standard for off-grid sanitation. You need two 5-gallon buckets, heavy-duty trash bags, a non-porous toilet seat (NOT a pool noodle), and a carbon cover material (sawdust, cat litter, dry leaves).
+
+Section 2: Location, Location, Location - The Looting Hierarchy
+Most people will swarm the obvious targets: the grocery store, the pharmacy, the gun shop. These will be stripped clean or become deadly traps within hours. You must think like a logistician, not a consumer. You are looking for the source of the supply chain, not the retail endpoint.
+
+The High-Value Targets (What to Loot):
+Distribution Centers & Wholesale Warehouses: This is the ultimate prize. These are the massive, unbranded buildings that supply the retail stores. They contain pallets of food, water, and supplies. They are often located in industrial parks, away from residential areas.
+
+Trucking Yards & Railroads: You are looking for abandoned semi-trailers and train cars. These are literal shipping containers full of goods. They may contain anything from lumber and fuel to consumer goods.
+
+Medical Supply Distributors & Veterinary Clinics: These are overlooked goldmines. A vet clinic has human-compatible antibiotics, painkillers, and surgical supplies. Medical distributors hold bulk quantities of everything a hospital needs.
+
+Hardware Stores & Community College Maintenance Shops: You need tools, fasteners, welding supplies, and safety gear. These locations have it all. You can use tools from here to open other locked locations.
+
+Microbreweries & Bakery Suppliers: A microbrewery has bulk grains, water purification systems, and can produce high-proof alcohol (a potent antiseptic and trade good). A bakery supplier has bulk quantities of flour, sugar, and yeast.
+
+Fire Stations & Government Buildings: Often have backup generators, fuel, water, and basic medical supplies.
+
+Campgrounds & Self-Storage Facilities: These can hold a treasure trove of camping gear, tools, and supplies. The fenced-in perimeter of a storage facility also offers a defensible base.
+
+The Low-Priority Targets (What to Avoid):
+Retail Grocery Stores and Pharmacies: These are the first to be stripped clean and are often centers of violence and chaos.
+
+Hospitals: Will be overwhelmed, quarantined, and dangerous.
+
+Gas Stations: Will be dry and are high-risk conflict zones.
+
+Section 3: Tactical Acquisition - How to Get In and Out
+You've identified your target. Now you need to get inside without getting killed.
+
+The Magic of Fail-Safe Hardware
+This is the single most important piece of knowledge for accessing a modern building with no power. You need to understand the difference between Fail-Safe and Fail-Secure.
+
+Fail-Secure (often called "Fail-Locked"): This is common on perimeter doors, IT closets, and asset vaults. It requires power to unlock. When the power goes out, it stays locked. You're not getting through without brute force.
+
+Fail-Safe (the miracle you're looking for): This is your golden ticket. These are electronic locks that require power to lock the door. When the power is removed—due to a grid failure, or a fire alarm activation—the lock automatically releases. They are designed this way for life safety, to ensure people can evacuate.
+
+Where to find them:
+
+Fire Doors: By code (e.g., NFPA 80), electric strikes on fire-rated doors must be fail-secure to maintain a fire barrier. However, the electrified panic hardware (the push bar) on these doors is often fail-safe. When the fire alarm is triggered, it cuts power, and the door unlocks for evacuation.
+
+Stairwell Doors: These are almost universally fail-safe. In a fire, they must unlock to allow people to re-enter floors or escape.
+
+Magnetic Locks (Maglocks): These are the classic fail-safe lock. They are a large electromagnet that bonds to a metal plate on the door. When power is cut, the magnetic field collapses, and the door is free. Look for large, rectangular blocks on the top of a door frame.
+
+How to exploit it:
+
+The Fire Alarm: The simplest method. Pull a fire alarm pull station. This signals the Fire Alarm Control Panel (FACP) to drop power to all fail-safe locks in the building, unlocking stairwells, fire doors, and electronically controlled egress doors. It will also cause an audible alarm, so move fast.
+
+The "Break Glass" Unit: Look for a green or red box next to a locked door. It's a manual power-cut switch for a maglock. Break the glass and press the button.
+
+Reading the Terrain: Manifests and Layout
+Shipping Manifests & Packing Lists: Found in a warehouse office or truck cab, these are treasure maps. They list item descriptions, quantities, weights, and sometimes storage locations. A packing list can have carton-level details that tell you exactly what's inside a sealed pallet.
+
+Warehouse Layout (U-Flow vs. I-Flow):
+
+A U-Flow layout has receiving and dispatch on the same side. This is good for security, as there's one main access point.
+
+An I-Flow (or Through-Flow) layout has them at opposite ends. This is often better for high-volume operations. It means you can enter one side and exit the other.
+
+Volumetric Math: A warehouse cannot be 100% full. Follow the 70/30 Rule. Only 70% of the floor space can be used for storage. The other 30% is for aisles, ventilation, and staging. This means there is always room to move. Also, remember that light, bulky items (blankets) take up far more space per ton than dense items (canned food).
+
+Section 4: Transportation and Storage - The Pelican Case Principle
+Your gear is useless if it's wet, broken, or left behind.
+
+Your Vehicle: The Bug-Out Platform
+The Winner: An older, mechanically simple diesel truck (pre-2000). Why? Diesel fuel can be stabilized and stored for 1-5 years. Older engines have minimal electronics, making them resilient to EMPs. They have the torque and payload for heavy gear and off-road travel.
+
+The Urban Option: An E-Bike. It's silent, maneuverable, and can be charged off-grid with a portable solar panel. It's the ultimate stealth vehicle for short-range scouting.
+
+Key Modifications: A winch (to get yourself out of trouble), a brush guard (to protect your vehicle), skid plates (to protect the undercarriage), and superior lighting.
+
+The Magic of Pelican Cases
+Forget cardboard boxes and cheap plastic bins. Your critical gear—medical supplies, electronics, ammunition, documents—needs to survive a drop off a cliff and a dunk in a river. This is the job of a Pelican case (or equivalent rotomolded cases).
+
+Why they are magic:
+
+Watertight & Dustproof: An IP67 rating means they are completely sealed against dust and can be submerged in water.
+
+Crushproof & Shockproof: They are built from high-impact copolymers that can withstand incredible force.
+
+Stackable: They interlock, making efficient use of space in a vehicle or base.
+
+Customizable: The "Pick 'N' Pluck" foam allows you to create a custom insert for your specific gear, preventing internal movement.
+
+Newer Models with Power: Some high-end Pelican cases now come with integrated power (e.g., the Pelican 1460EMS with a built-in power supply) or solar panels, making them a self-contained workstation for field medical or communications gear.
+
+You use these for the gear that must not fail. Your trauma kit, your radio, your night vision, your laptop with all your survival data.
+
+Section 5: Operations, Storage, and Community
+Stockpile Management: The 70/30 Rule and the 11 Golden Rules
+Storage: In your base, apply the 70/30 Spatial Utilization Rule. 70% of your space is for gear, 30% is for movement, ventilation, and workspace. Never block your own access.
+
+Rotation: Follow FEFO (First Expired, First Out) for food and medicine. Follow FIFO (First In, First Out) for everything else. This prevents spoilage.
+
+Stacking: Don't build unstable towers. Stacks over 2.5 meters high must be pyramided. Keep everything at least 50 cm (2 feet) from the walls for ventilation and pest control.
+
+Security & Defense: The Human Element
+The 3-Tier System: You need a strategic commander (you), a tactical manager (for daily ops), and operational staff (for physical tasks, loading, guard duty).
+
+Access Control: Maintain a strict keyholder list. Log every entry and exit. A single point of entry is easiest to defend.
+
+Community is Your Ultimate Force Multiplier: The lone wolf dies, the pack survives. This is the central lesson of every source. Find other survivors and build a community. A group can defend a position, share watch duties, pool skills (medical, mechanical, gardening), and support each other psychologically. Trust and mutual aid are more powerful than any stockpile.
+
+The Unforgiving Environment
+Pests: They will find your food. Use non-toxic deterrents first: cats, predator bird sounds, and rigorous cleanliness (a 1:1 water/vinegar solution to wipe down surfaces).
+
+Rats: The most dangerous pest. They destroy food and spread disease. If you must use poison, be aware that poisoned rats often flee the area to die, potentially entering the local food chain. This can cause a public health crisis. Have a plan for rodent-proofing your storage (metal containers, concrete floors, steel wool in gaps).
+
+Chemicals & Fuel: Store all fuels, gases, and corrosive chemicals in a separate, locked, and well-ventilated shed outside your main living area. There must be a 10-meter (30-foot) clear zone with no smoking or open flames.
+
+What NOT To Do:
+Don't rely on "Just-in-Time": The system is designed for efficiency, not resilience. It will fail.
+
+Don't be a lone wolf. The psychological stress and physical workload will destroy you. Find your group.
+
+Don't ignore sanitation. The second wave of death in a disaster is disease. A single case of cholera can destroy your entire community.
+
+Don't be a consumer. The retail stores are a trap. Think like a producer, a scavenger of the supply chain itself. Find the warehouses, the logistics hubs, and the freight yards.
+
+Final Thoughts: The Architecture of Readiness
+Surviving a collapse is not about luck. It is a strategy of risk mitigation. It is the application of spatial math, passive thermal engineering, low-tech operational hacks, and strict quality control. It is the foresight to build a buffer before the crisis hits, and the cunning to know where to find the real supplies when the shelves are empty. It is the humility to know that you cannot do it alone, and the strength to build a community that can weather the storm.
+
+Stay sharp. Stay prepped. And remember, the best time to plant a tree was 20 years ago. The second-best time is today.
